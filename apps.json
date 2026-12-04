@@ -77,7 +77,7 @@
         "score": 4.5,
         "installs": "5,000,000+",
         "url": "https://play.google.com/store/apps/details?id=com.tongyi.intl&hl=en&gl=us",
-        "description": "Black Friday: 50% off Qwen AI membership — more credits for chat, photo, video..."
+        "description": "Qwen: chat, translation, video and photos. Qwen AI makes work and life easier...."
     },
     {
         "title": "All Tools: 70+ Utilities",
@@ -112,28 +112,12 @@
         "description": "The Swiss-Army app for your phone - fast & offline-ready...."
     },
     {
-        "title": "KitNext: 64 Utility Tools",
-        "icon": "https://play-lh.googleusercontent.com/gCyoV6KXhAX07KobUmVglqESiIxHoaOCHV8mUSxByXx3oVu03OFmB2o1MdYDmUsfyz57BMhRtpBM7VyEUM8rVQ",
-        "score": 4.0,
-        "installs": "1+",
-        "url": "https://play.google.com/store/apps/details?id=com.vasu.kitnext.kitnext&hl=en&gl=us",
-        "description": "Everything useful, in your pocket. Offline utility toolbox with 64 tools...."
-    },
-    {
         "title": "Tooly – All Smart Tools & AI",
         "icon": "https://play-lh.googleusercontent.com/7cw5kv4U2RPC1b8T7fXIhZ3OJS9O9o3pgcKmg-NJaMJe0hkis6JjB4EVIZrioWxBHM-H1uLZzkJGj_baeZAy",
         "score": 4.0,
         "installs": "100+",
         "url": "https://play.google.com/store/apps/details?id=com.tooly.lp&hl=en&gl=us",
         "description": "100+ smart utilities, AI tools & everyday solutions in one app...."
-    },
-    {
-        "title": "Tooly Toolbox All Tools In One",
-        "icon": "https://play-lh.googleusercontent.com/3cC0TdImz_yFG1VFu_hDbHhsy0kGPgijsoffE_1gVjlmAOYMVzQfGmGa50m3JyyYbiqENSeveS0bNcLSNbnB",
-        "score": 4.2,
-        "installs": "500,000+",
-        "url": "https://play.google.com/store/apps/details?id=com.yousx.thetoolsapp&hl=en&gl=us",
-        "description": "All-in-one smart tool box with converters, utilities & AI productivity tools...."
     },
     {
         "title": "Eldes Utility tool",
@@ -144,6 +128,22 @@
         "description": "Configure new generation Eldes hybrid systems...."
     },
     {
+        "title": "Tooly Toolbox All Tools In One",
+        "icon": "https://play-lh.googleusercontent.com/3cC0TdImz_yFG1VFu_hDbHhsy0kGPgijsoffE_1gVjlmAOYMVzQfGmGa50m3JyyYbiqENSeveS0bNcLSNbnB",
+        "score": 4.2,
+        "installs": "500,000+",
+        "url": "https://play.google.com/store/apps/details?id=com.yousx.thetoolsapp&hl=en&gl=us",
+        "description": "All-in-one smart tool box with converters, utilities & AI productivity tools...."
+    },
+    {
+        "title": "KitNext: 64 Utility Tools",
+        "icon": "https://play-lh.googleusercontent.com/gCyoV6KXhAX07KobUmVglqESiIxHoaOCHV8mUSxByXx3oVu03OFmB2o1MdYDmUsfyz57BMhRtpBM7VyEUM8rVQ",
+        "score": 4.0,
+        "installs": "1+",
+        "url": "https://play.google.com/store/apps/details?id=com.vasu.kitnext.kitnext&hl=en&gl=us",
+        "description": "Everything useful, in your pocket. Offline utility toolbox with 64 tools...."
+    },
+    {
         "title": "Flex Utility Premium",
         "icon": "https://play-lh.googleusercontent.com/QSiFVkAisdK_Qz2U4gReFvH6udawk_GBHBwqhU_AaBg-EFVPtf8KViKqKsnGPIElSxzb7-ZNPX8tMJNyM0qP",
         "score": 4.7,
@@ -152,12 +152,12 @@
         "description": "The Ultimate Flex Drivers Utility App - Convenient Tapping & Block Filters..."
     },
     {
-        "title": "Toolive - Productivity Tools",
-        "icon": "https://play-lh.googleusercontent.com/WJYTlEFMNh9A_deI2aCxE7FYmllS5JeOttrCsv9S5NfBqzNvWWhNCbn3YMaKM1cWHWfFwOop2L-HQtG3xW1y",
+        "title": "All Smart Tools - Daily Uses",
+        "icon": "https://play-lh.googleusercontent.com/QF48zb-hS1I41jeluuOMTuChhDzHHbqaD4KiEZHRxbVlVMndnDqVVUOhhwotCAFaVwNgQPXFtbAHKz2S3rFKeA",
         "score": 3.9,
-        "installs": "10,000+",
-        "url": "https://play.google.com/store/apps/details?id=com.digitaltool.mobiletoolbox.smarttoolbox&hl=en&gl=us",
-        "description": "150+ essential tools in one app. PDF, Calc, Unit Converter & more, Works Offline..."
+        "installs": "50,000+",
+        "url": "https://play.google.com/store/apps/details?id=com.sm.allsmarttools&hl=en&gl=us",
+        "description": "125+ daily utility tools: converter, scanner, calculator & more..."
     },
     {
         "title": "IndusInd Bank: Savings A/C, FD",
@@ -208,14 +208,6 @@
         "description": "IndusInd Insurance App (formerly Reliance Self-i) by IndusInd General Insurance..."
     },
     {
-        "title": "IPO INDIE - Info & Allotment",
-        "icon": "https://play-lh.googleusercontent.com/ytB3aNDgQVpQirCAkXV8q0OcQmweXHSNJ-rj36auVYORsGH00Q4E6PkgWlJK8KJCG3ejU_CgrAvYC7W6uV-Upw",
-        "score": 4.0,
-        "installs": "1,000+",
-        "url": "https://play.google.com/store/apps/details?id=com.twinthink.ipoindex&hl=en&gl=us",
-        "description": "IPO INDIE is your simple and reliable companion for tracking MainBoard IPOs...."
-    },
-    {
         "title": "Digital Rupee by IndusInd Bank",
         "icon": "https://play-lh.googleusercontent.com/WYg2Vb7lYJHfpO_gKwBiAkm8f20ZOE8MBIZPkYbWZrFW_n12bTmnaOIY4-1Jl-yF9HexbLbNKw9gsuGUsgxUMA",
         "score": 4.0,
@@ -238,6 +230,14 @@
         "installs": "10,000+",
         "url": "https://play.google.com/store/apps/details?id=com.indusind.corporate&hl=en&gl=us",
         "description": "Secure corporate banking on-the-go with cash and trade services...."
+    },
+    {
+        "title": "Indus: Invest In India From AU",
+        "icon": "https://play-lh.googleusercontent.com/vuVtdf6ZMxTzc5oaOHBTuqtmZ7T-v_E2UMXEM5Lw3RzhmUyzLENWegfzA9G7wqfUl01o8EWrKiv6SxM0L3IJNA",
+        "score": 4.0,
+        "installs": "5,000+",
+        "url": "https://play.google.com/store/apps/details?id=com.indus.investments.au&hl=en&gl=us",
+        "description": "Indus allows Australian's to invest directly in the world’s fastest economy...."
     },
     {
         "title": "NFC.cool Tools Reader & Writer",
@@ -280,14 +280,6 @@
         "description": "Cool Black Launcher Theme to Make your phone stylish..."
     },
     {
-        "title": "Toolive - Productivity Tools",
-        "icon": "https://play-lh.googleusercontent.com/WJYTlEFMNh9A_deI2aCxE7FYmllS5JeOttrCsv9S5NfBqzNvWWhNCbn3YMaKM1cWHWfFwOop2L-HQtG3xW1y",
-        "score": 3.9,
-        "installs": "10,000+",
-        "url": "https://play.google.com/store/apps/details?id=com.digitaltool.mobiletoolbox.smarttoolbox&hl=en&gl=us",
-        "description": "150+ essential tools in one app. PDF, Calc, Unit Converter & more, Works Offline..."
-    },
-    {
         "title": "ToolBox Pro: All-in-One Tools",
         "icon": "https://play-lh.googleusercontent.com/iWD89fAtnf21NWkQAEPznVMYhmNY50l2sLy6Fy48xyIYM76XUHRd7Fg2Ku3_PtmL21Lo-ITu1rv2xlyxTdKA",
         "score": 4.7,
@@ -302,6 +294,14 @@
         "installs": "1,000,000+",
         "url": "https://play.google.com/store/apps/details?id=com.danfoss.koolapp&hl=en&gl=us",
         "description": "The all-in-one app for air conditioning and refrigeration technicians...."
+    },
+    {
+        "title": "Toolive - Productivity Tools",
+        "icon": "https://play-lh.googleusercontent.com/WJYTlEFMNh9A_deI2aCxE7FYmllS5JeOttrCsv9S5NfBqzNvWWhNCbn3YMaKM1cWHWfFwOop2L-HQtG3xW1y",
+        "score": 3.9,
+        "installs": "10,000+",
+        "url": "https://play.google.com/store/apps/details?id=com.digitaltool.mobiletoolbox.smarttoolbox&hl=en&gl=us",
+        "description": "150+ essential tools in one app. PDF, Calc, Unit Converter & more, Works Offline..."
     },
     {
         "title": "CPU Monitor - temperature",
