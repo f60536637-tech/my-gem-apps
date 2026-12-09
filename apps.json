@@ -1,13 +1,5 @@
 [
     {
-        "title": "Google Calendar",
-        "icon": "https://play-lh.googleusercontent.com/vEoqLbT_QkYcEaawWBRc22N6i98OUtOUpM1LmKdVs_xx7lCsUyFfV0ZiqoUXjMijUteiBhhN4K5MpoF96FRNOg",
-        "score": 4.6,
-        "installs": "10,000,000,000+",
-        "url": "https://play.google.com/store/apps/details?id=com.google.android.calendar&hl=en&gl=us",
-        "description": "Make the most of your day with Google Calendar, part of Google Workspace..."
-    },
-    {
         "title": "ChatGPT",
         "icon": "https://play-lh.googleusercontent.com/T9J8e9oxxPd600j_KPM4KK2GHfNpUpGBdTy8lHPXBXpOUfGusRuZXj0UMgFNrP8we6LVt9V-AibEgcLootE6VK4",
         "score": 4.8,
@@ -24,12 +16,12 @@
         "description": "Chat to start writing, planning, creating, learning and more with Google AI..."
     },
     {
-        "title": "Forest: Stay Focused",
-        "icon": "https://play-lh.googleusercontent.com/l879lJr_CUUdv98GPqVuvLd-C7eG9A3QL4GngHwQ16ziR8TMvRJxSSqamDKNeu7YYNkP_LR5-XzB9Uwu4J2D",
-        "score": 4.3,
-        "installs": "50,000,000+",
-        "url": "https://play.google.com/store/apps/details?id=cc.forestapp&hl=en&gl=us",
-        "description": "Pomodoro study timer to beat phone addiction, manage ADHD & stay focused...."
+        "title": "Google Calendar",
+        "icon": "https://play-lh.googleusercontent.com/vEoqLbT_QkYcEaawWBRc22N6i98OUtOUpM1LmKdVs_xx7lCsUyFfV0ZiqoUXjMijUteiBhhN4K5MpoF96FRNOg",
+        "score": 4.6,
+        "installs": "10,000,000,000+",
+        "url": "https://play.google.com/store/apps/details?id=com.google.android.calendar&hl=en&gl=us",
+        "description": "Make the most of your day with Google Calendar, part of Google Workspace..."
     },
     {
         "title": "Microsoft Copilot",
@@ -80,20 +72,20 @@
         "description": "Chat with AI: Your smart writing assistant, AI generator, and coding partner...."
     },
     {
+        "title": "Qwen - Alibaba AI Assistant",
+        "icon": "https://play-lh.googleusercontent.com/-SUB6T0UdmPr0gPcIPXogEQ3El4aYk6apnZq3lFQW_at2wMizZGf5z94g4llaFpMYT7TULJtupWPOu8r9mN8mek",
+        "score": 4.5,
+        "installs": "5,000,000+",
+        "url": "https://play.google.com/store/apps/details?id=com.tongyi.intl&hl=en&gl=us",
+        "description": "Qwen: chat, translation, video and photos. Qwen AI makes work and life easier...."
+    },
+    {
         "title": "All Tools: 70+ Utilities",
         "icon": "https://play-lh.googleusercontent.com/1UeZgCt8ES62CkyfAZUbhrC1Nnw9y1-PuV9wXbhurR_T6wno4bH0G4Bi3JVjE4-gUOd3qT49nor9hSsqEvs-228",
         "score": 4.6,
         "installs": "1,000,000+",
         "url": "https://play.google.com/store/apps/details?id=com.pradhyu.alltoolseveryutility&hl=en&gl=us",
         "description": "70+ utility tools in one app. Works offline and is decentralised...."
-    },
-    {
-        "title": "Toolbox - Everyday Utilities",
-        "icon": "https://play-lh.googleusercontent.com/AnPnj8OL90J6Td9EXjpIhBLD2GchONn1VQN8Y8uXm-mWAvVeC5BN-o5rDXE2g7cZWeBMEPgRcOs1eEJVgo-sh8A",
-        "score": 4.8,
-        "installs": "1,000+",
-        "url": "https://play.google.com/store/apps/details?id=com.vedtechnologies.toolbox&hl=en&gl=us",
-        "description": "40+ everyday tools: compass, ruler, calculator, timer, QR scanner and more...."
     },
     {
         "title": "PDF Utility Tools & Converter",
@@ -104,28 +96,12 @@
         "description": "PDF Utility Tools - Converter - Images To PDF , Merge, Reorder, Compress, No Ads..."
     },
     {
-        "title": "Tooly – All Smart Tools & AI",
-        "icon": "https://play-lh.googleusercontent.com/7cw5kv4U2RPC1b8T7fXIhZ3OJS9O9o3pgcKmg-NJaMJe0hkis6JjB4EVIZrioWxBHM-H1uLZzkJGj_baeZAy",
+        "title": "Utility Tools Hub",
+        "icon": "https://play-lh.googleusercontent.com/OCPUIT3SfdHJs6eQHdncusiEGMUk742kkt6BxhCGUEbeXuFZuaFcB6FVgF0o9k8czqNbazBFmJsE3baz8OK9qQ",
         "score": 4.0,
-        "installs": "100+",
-        "url": "https://play.google.com/store/apps/details?id=com.tooly.lp&hl=en&gl=us",
-        "description": "100+ smart utilities, AI tools & everyday solutions in one app...."
-    },
-    {
-        "title": "Flex Utility Premium",
-        "icon": "https://play-lh.googleusercontent.com/QSiFVkAisdK_Qz2U4gReFvH6udawk_GBHBwqhU_AaBg-EFVPtf8KViKqKsnGPIElSxzb7-ZNPX8tMJNyM0qP",
-        "score": 4.7,
-        "installs": "10,000+",
-        "url": "https://play.google.com/store/apps/details?id=us.flexswag.flexutilitypremium&hl=en&gl=us",
-        "description": "The Ultimate Flex Drivers Utility App - Convenient Tapping & Block Filters..."
-    },
-    {
-        "title": "Eldes Utility tool",
-        "icon": "https://play-lh.googleusercontent.com/t1wrqZgab_egBG-Yk0VRjy7EajvPhpMi7Rbro9jZYLZPl8D91jxmVWcv1XX9JDhgQr1iHvijENP7_0f8qnPP",
-        "score": 4.0,
-        "installs": "10,000+",
-        "url": "https://play.google.com/store/apps/details?id=org.eldes.tool&hl=en&gl=us",
-        "description": "Configure new generation Eldes hybrid systems...."
+        "installs": "1+",
+        "url": "https://play.google.com/store/apps/details?id=com.app.utilitytoolshub&hl=en&gl=us",
+        "description": "Access calculators, converters, password tools, colors, and everyday utilities...."
     },
     {
         "title": "Tooly Toolbox All Tools In One",
@@ -136,20 +112,44 @@
         "description": "All-in-one smart tool box with converters, utilities & AI productivity tools...."
     },
     {
-        "title": "Toolive - Productivity Tools",
-        "icon": "https://play-lh.googleusercontent.com/WJYTlEFMNh9A_deI2aCxE7FYmllS5JeOttrCsv9S5NfBqzNvWWhNCbn3YMaKM1cWHWfFwOop2L-HQtG3xW1y",
-        "score": 3.9,
-        "installs": "10,000+",
-        "url": "https://play.google.com/store/apps/details?id=com.digitaltool.mobiletoolbox.smarttoolbox&hl=en&gl=us",
-        "description": "150+ essential tools in one app. PDF, Calc, Unit Converter & more, Works Offline..."
+        "title": "QuickTools: Utility Tools",
+        "icon": "https://play-lh.googleusercontent.com/QrzxL_q3LhFo6-w9yg5llKKfwqB1xUZjIphe3cXL1fPBlkbw7ynqT6m4g_TwfpMpJW21GC1DP_iEZfyyuW6XBks",
+        "score": 4.0,
+        "installs": "100+",
+        "url": "https://play.google.com/store/apps/details?id=com.quickhub.tools&hl=en&gl=us",
+        "description": "QR scanner, calculators, converters, barcode scanner & daily tools...."
     },
     {
-        "title": "OmniTools - All-in-One Toolkit",
-        "icon": "https://play-lh.googleusercontent.com/DF0JE9uor_mC37wSZi21owTJtcGNfKOM8FafSQrWZld3kPQGYvK3TPTbV9DRgAz1LL4K8o_ekxmcQc2paH4Gcg",
-        "score": 4.7,
-        "installs": "50,000+",
-        "url": "https://play.google.com/store/apps/details?id=com.snitl.omnitools&hl=en&gl=us",
-        "description": "The Swiss-Army app for your phone - fast & offline-ready...."
+        "title": "Eldes Utility tool",
+        "icon": "https://play-lh.googleusercontent.com/t1wrqZgab_egBG-Yk0VRjy7EajvPhpMi7Rbro9jZYLZPl8D91jxmVWcv1XX9JDhgQr1iHvijENP7_0f8qnPP",
+        "score": 4.0,
+        "installs": "10,000+",
+        "url": "https://play.google.com/store/apps/details?id=org.eldes.tool&hl=en&gl=us",
+        "description": "Configure new generation Eldes hybrid systems...."
+    },
+    {
+        "title": "IP Tools: Network Utilities",
+        "icon": "https://play-lh.googleusercontent.com/iA5wk12Kyuh8olJ6cH_4Ak00lyPhfQa73fP1bBGxLMyNoTvP3Kk-3-rqZ1q-bREhx6IyTNynRfmnIbXMnUsoc_0",
+        "score": 4.6,
+        "installs": "10,000,000+",
+        "url": "https://play.google.com/store/apps/details?id=com.ddm.iptools&hl=en&gl=us",
+        "description": "Advanced WiFi Analyzer & Network Scanner. Ping, DNS, ISP, IP tracker..."
+    },
+    {
+        "title": "Director Utility",
+        "icon": "https://play-lh.googleusercontent.com/GIkJBeebesT-cLuMK0MLolLdQ0a_E4IM-d4r0nsA1cLFWXGCIzFaqoLp4JzWKAZRAzlyKmKFh84IBnWX8mxa",
+        "score": 4.0,
+        "installs": "1,000+",
+        "url": "https://play.google.com/store/apps/details?id=com.magewell.director.assistant&hl=en&gl=us",
+        "description": "It enables easy remote control and multi-camera access to Director device...."
+    },
+    {
+        "title": "All in one Tools -Utility",
+        "icon": "https://play-lh.googleusercontent.com/1aA7WumZpz_YimdOUOlH9HEAKKJvwTJrpdNaMrhKMFCCP3EUTZ1AeDbWjpUqAMW6b0mCAaJ9tsiGFJxOlAtuew",
+        "score": 4.0,
+        "installs": "100+",
+        "url": "https://play.google.com/store/apps/details?id=com.velox_tools.app&hl=en&gl=us",
+        "description": "All-in-one smart tools app for  games, utilities, calculators & converters,etc...."
     },
     {
         "title": "All Smart Tools - Daily Uses",
@@ -208,20 +208,20 @@
         "description": "IndusInd Insurance App (formerly Reliance Self-i) by IndusInd General Insurance..."
     },
     {
-        "title": "Digital Rupee by IndusInd Bank",
-        "icon": "https://play-lh.googleusercontent.com/WYg2Vb7lYJHfpO_gKwBiAkm8f20ZOE8MBIZPkYbWZrFW_n12bTmnaOIY4-1Jl-yF9HexbLbNKw9gsuGUsgxUMA",
-        "score": 4.0,
-        "installs": "100,000+",
-        "url": "https://play.google.com/store/apps/details?id=in.sarvatra.erupeeINDUSIND&hl=en&gl=us",
-        "description": "Digital Rupee (e₹) powered by IndusInd Bank, to propagate RBI’s CBDC Network..."
-    },
-    {
         "title": "Indus by Sarvam",
         "icon": "https://play-lh.googleusercontent.com/LSzd-wCtujxb92EbESkysihlNH5AtqSqvb_W-a9-5WHXlhADlUc7RRXoWCc3Qfy6kczfbLEMR7uYS1miwBiArg",
         "score": 4.7,
         "installs": "100,000+",
         "url": "https://play.google.com/store/apps/details?id=ai.sarvam.indus&hl=en&gl=us",
         "description": "Chat in every Indian language. Your AI assistant, built for India...."
+    },
+    {
+        "title": "Digital Rupee by IndusInd Bank",
+        "icon": "https://play-lh.googleusercontent.com/WYg2Vb7lYJHfpO_gKwBiAkm8f20ZOE8MBIZPkYbWZrFW_n12bTmnaOIY4-1Jl-yF9HexbLbNKw9gsuGUsgxUMA",
+        "score": 4.0,
+        "installs": "100,000+",
+        "url": "https://play.google.com/store/apps/details?id=in.sarvatra.erupeeINDUSIND&hl=en&gl=us",
+        "description": "Digital Rupee (e₹) powered by IndusInd Bank, to propagate RBI’s CBDC Network..."
     },
     {
         "title": "IndusDIRECT Corporate",
@@ -280,20 +280,12 @@
         "description": "Cool Black Launcher Theme to Make your phone stylish..."
     },
     {
-        "title": "Toolive - Productivity Tools",
-        "icon": "https://play-lh.googleusercontent.com/WJYTlEFMNh9A_deI2aCxE7FYmllS5JeOttrCsv9S5NfBqzNvWWhNCbn3YMaKM1cWHWfFwOop2L-HQtG3xW1y",
-        "score": 3.9,
-        "installs": "10,000+",
-        "url": "https://play.google.com/store/apps/details?id=com.digitaltool.mobiletoolbox.smarttoolbox&hl=en&gl=us",
-        "description": "150+ essential tools in one app. PDF, Calc, Unit Converter & more, Works Offline..."
-    },
-    {
-        "title": "Ref Tools",
-        "icon": "https://play-lh.googleusercontent.com/tNI8sRoHH1aWBbsZPDiX4_FliCb5U9qFrUYQOHvX29g0ufA9TcW2EwvOmwml1SxhyLpDxoxH56L4lF6zw4m4bQ",
-        "score": 4.7,
-        "installs": "1,000,000+",
-        "url": "https://play.google.com/store/apps/details?id=com.danfoss.koolapp&hl=en&gl=us",
-        "description": "The all-in-one app for air conditioning and refrigeration technicians...."
+        "title": "Strong Cool",
+        "icon": "https://play-lh.googleusercontent.com/fOCDI0RcDsQWzvuW6nsEKUWEYwSTLj1HX_PwO2lMgbb1m-RynysuPl7Rh8YnpnCoGy-3-RAJNl4eImzoBRNogw",
+        "score": 4.0,
+        "installs": "10+",
+        "url": "https://play.google.com/store/apps/details?id=com.strongcool.mobile&hl=en&gl=us",
+        "description": "Shop refrigeration and AC spare parts, compressors, and copper easily...."
     },
     {
         "title": "CPU Monitor - temperature",
@@ -304,11 +296,19 @@
         "description": "Monitor CPU usage and frequency real time; View details of your phone...."
     },
     {
-        "title": "ToolBox Pro: All-in-One Tools",
-        "icon": "https://play-lh.googleusercontent.com/iWD89fAtnf21NWkQAEPznVMYhmNY50l2sLy6Fy48xyIYM76XUHRd7Fg2Ku3_PtmL21Lo-ITu1rv2xlyxTdKA",
+        "title": "Ref Tools",
+        "icon": "https://play-lh.googleusercontent.com/tNI8sRoHH1aWBbsZPDiX4_FliCb5U9qFrUYQOHvX29g0ufA9TcW2EwvOmwml1SxhyLpDxoxH56L4lF6zw4m4bQ",
         "score": 4.7,
-        "installs": "5,000+",
-        "url": "https://play.google.com/store/apps/details?id=com.toolboxpro.app&hl=en&gl=us",
-        "description": "110+ tools in one app: calculators, converters, phone tests and more..."
+        "installs": "1,000,000+",
+        "url": "https://play.google.com/store/apps/details?id=com.danfoss.koolapp&hl=en&gl=us",
+        "description": "The all-in-one app for air conditioning and refrigeration technicians...."
+    },
+    {
+        "title": "Chippy Tools: Carpentry Calc",
+        "icon": "https://play-lh.googleusercontent.com/4cJpgaLPiDDpho0zs5t8SoHRjfd4WC4p2lYzQB_tPHcQDmqPhLXRsuMi5qutO5q9uZWXLIpxMnO6zLZ4wnhl",
+        "score": 3.6,
+        "installs": "50,000+",
+        "url": "https://play.google.com/store/apps/details?id=tools.chippy&hl=en&gl=us",
+        "description": "Construction & framing calculator: stairs, concrete, roof pitch & feet-inches...."
     }
 ]
