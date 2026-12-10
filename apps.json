@@ -16,6 +16,14 @@
         "description": "Chat to start writing, planning, creating, learning and more with Google AI..."
     },
     {
+        "title": "Daily Planner, To Do List",
+        "icon": "https://play-lh.googleusercontent.com/US5ULGaYAMGQDMT6Q3gl8sMKeuNNk891yuJJdL4vDUcaNwzHieGKZn5hRcw31Sh0uunDBbCpFW9j9yS5Urs6GXo",
+        "score": 4.6,
+        "installs": "1,000,000+",
+        "url": "https://play.google.com/store/apps/details?id=com.planner.journal&hl=en&gl=us",
+        "description": "Daily Planner, To Do List, Journal, ADHD & Schedule Planner Templates for 2027...."
+    },
+    {
         "title": "Google Calendar",
         "icon": "https://play-lh.googleusercontent.com/vEoqLbT_QkYcEaawWBRc22N6i98OUtOUpM1LmKdVs_xx7lCsUyFfV0ZiqoUXjMijUteiBhhN4K5MpoF96FRNOg",
         "score": 4.6,
@@ -72,20 +80,20 @@
         "description": "Chat with AI: Your smart writing assistant, AI generator, and coding partner...."
     },
     {
-        "title": "Qwen - Alibaba AI Assistant",
-        "icon": "https://play-lh.googleusercontent.com/-SUB6T0UdmPr0gPcIPXogEQ3El4aYk6apnZq3lFQW_at2wMizZGf5z94g4llaFpMYT7TULJtupWPOu8r9mN8mek",
-        "score": 4.5,
-        "installs": "5,000,000+",
-        "url": "https://play.google.com/store/apps/details?id=com.tongyi.intl&hl=en&gl=us",
-        "description": "Qwen: chat, translation, video and photos. Qwen AI makes work and life easier...."
-    },
-    {
         "title": "All Tools: 70+ Utilities",
         "icon": "https://play-lh.googleusercontent.com/1UeZgCt8ES62CkyfAZUbhrC1Nnw9y1-PuV9wXbhurR_T6wno4bH0G4Bi3JVjE4-gUOd3qT49nor9hSsqEvs-228",
         "score": 4.6,
         "installs": "1,000,000+",
         "url": "https://play.google.com/store/apps/details?id=com.pradhyu.alltoolseveryutility&hl=en&gl=us",
         "description": "70+ utility tools in one app. Works offline and is decentralised...."
+    },
+    {
+        "title": "Toolbox - Everyday Utilities",
+        "icon": "https://play-lh.googleusercontent.com/AnPnj8OL90J6Td9EXjpIhBLD2GchONn1VQN8Y8uXm-mWAvVeC5BN-o5rDXE2g7cZWeBMEPgRcOs1eEJVgo-sh8A",
+        "score": 4.8,
+        "installs": "1,000+",
+        "url": "https://play.google.com/store/apps/details?id=com.vedtechnologies.toolbox&hl=en&gl=us",
+        "description": "40+ everyday tools: compass, ruler, calculator, timer, QR scanner and more...."
     },
     {
         "title": "PDF Utility Tools & Converter",
@@ -96,12 +104,12 @@
         "description": "PDF Utility Tools - Converter - Images To PDF , Merge, Reorder, Compress, No Ads..."
     },
     {
-        "title": "Utility Tools Hub",
-        "icon": "https://play-lh.googleusercontent.com/OCPUIT3SfdHJs6eQHdncusiEGMUk742kkt6BxhCGUEbeXuFZuaFcB6FVgF0o9k8czqNbazBFmJsE3baz8OK9qQ",
+        "title": "Utility Tools Box",
+        "icon": "https://play-lh.googleusercontent.com/pcsb/AEecphaTR9nQAXFAU-Kvhc3PggA2zSfjdKnjWCnskEvkiTEw6H9Fas6aHKjyrourcCAwlCZZxOPbtMV96dt8Mz7a4o6oGysfII4",
         "score": 4.0,
-        "installs": "1+",
-        "url": "https://play.google.com/store/apps/details?id=com.app.utilitytoolshub&hl=en&gl=us",
-        "description": "Access calculators, converters, password tools, colors, and everyday utilities...."
+        "installs": "0+",
+        "url": "https://play.google.com/store/apps/details?id=com.app.utilitytoolsbox&hl=en&gl=us",
+        "description": "Access calculators, converters, date tools, and useful everyday utilities...."
     },
     {
         "title": "Tooly Toolbox All Tools In One",
@@ -112,14 +120,6 @@
         "description": "All-in-one smart tool box with converters, utilities & AI productivity tools...."
     },
     {
-        "title": "QuickTools: Utility Tools",
-        "icon": "https://play-lh.googleusercontent.com/QrzxL_q3LhFo6-w9yg5llKKfwqB1xUZjIphe3cXL1fPBlkbw7ynqT6m4g_TwfpMpJW21GC1DP_iEZfyyuW6XBks",
-        "score": 4.0,
-        "installs": "100+",
-        "url": "https://play.google.com/store/apps/details?id=com.quickhub.tools&hl=en&gl=us",
-        "description": "QR scanner, calculators, converters, barcode scanner & daily tools...."
-    },
-    {
         "title": "Eldes Utility tool",
         "icon": "https://play-lh.googleusercontent.com/t1wrqZgab_egBG-Yk0VRjy7EajvPhpMi7Rbro9jZYLZPl8D91jxmVWcv1XX9JDhgQr1iHvijENP7_0f8qnPP",
         "score": 4.0,
@@ -128,41 +128,41 @@
         "description": "Configure new generation Eldes hybrid systems...."
     },
     {
-        "title": "IP Tools: Network Utilities",
-        "icon": "https://play-lh.googleusercontent.com/iA5wk12Kyuh8olJ6cH_4Ak00lyPhfQa73fP1bBGxLMyNoTvP3Kk-3-rqZ1q-bREhx6IyTNynRfmnIbXMnUsoc_0",
-        "score": 4.6,
-        "installs": "10,000,000+",
-        "url": "https://play.google.com/store/apps/details?id=com.ddm.iptools&hl=en&gl=us",
-        "description": "Advanced WiFi Analyzer & Network Scanner. Ping, DNS, ISP, IP tracker..."
+        "title": "Flex Utility Premium",
+        "icon": "https://play-lh.googleusercontent.com/QSiFVkAisdK_Qz2U4gReFvH6udawk_GBHBwqhU_AaBg-EFVPtf8KViKqKsnGPIElSxzb7-ZNPX8tMJNyM0qP",
+        "score": 4.7,
+        "installs": "10,000+",
+        "url": "https://play.google.com/store/apps/details?id=us.flexswag.flexutilitypremium&hl=en&gl=us",
+        "description": "The Ultimate Flex Drivers Utility App - Convenient Tapping & Block Filters..."
     },
     {
-        "title": "Director Utility",
-        "icon": "https://play-lh.googleusercontent.com/GIkJBeebesT-cLuMK0MLolLdQ0a_E4IM-d4r0nsA1cLFWXGCIzFaqoLp4JzWKAZRAzlyKmKFh84IBnWX8mxa",
-        "score": 4.0,
-        "installs": "1,000+",
-        "url": "https://play.google.com/store/apps/details?id=com.magewell.director.assistant&hl=en&gl=us",
-        "description": "It enables easy remote control and multi-camera access to Director device...."
-    },
-    {
-        "title": "All in one Tools -Utility",
-        "icon": "https://play-lh.googleusercontent.com/1aA7WumZpz_YimdOUOlH9HEAKKJvwTJrpdNaMrhKMFCCP3EUTZ1AeDbWjpUqAMW6b0mCAaJ9tsiGFJxOlAtuew",
-        "score": 4.0,
-        "installs": "100+",
-        "url": "https://play.google.com/store/apps/details?id=com.velox_tools.app&hl=en&gl=us",
-        "description": "All-in-one smart tools app for  games, utilities, calculators & converters,etc...."
-    },
-    {
-        "title": "All Smart Tools - Daily Uses",
-        "icon": "https://play-lh.googleusercontent.com/QF48zb-hS1I41jeluuOMTuChhDzHHbqaD4KiEZHRxbVlVMndnDqVVUOhhwotCAFaVwNgQPXFtbAHKz2S3rFKeA",
-        "score": 3.9,
+        "title": "OmniTools - All-in-One Toolkit",
+        "icon": "https://play-lh.googleusercontent.com/DF0JE9uor_mC37wSZi21owTJtcGNfKOM8FafSQrWZld3kPQGYvK3TPTbV9DRgAz1LL4K8o_ekxmcQc2paH4Gcg",
+        "score": 4.7,
         "installs": "50,000+",
-        "url": "https://play.google.com/store/apps/details?id=com.sm.allsmarttools&hl=en&gl=us",
-        "description": "125+ daily utility tools: converter, scanner, calculator & more..."
+        "url": "https://play.google.com/store/apps/details?id=com.snitl.omnitools&hl=en&gl=us",
+        "description": "The Swiss-Army app for your phone - fast & offline-ready...."
+    },
+    {
+        "title": "Toolive - Productivity Tools",
+        "icon": "https://play-lh.googleusercontent.com/WJYTlEFMNh9A_deI2aCxE7FYmllS5JeOttrCsv9S5NfBqzNvWWhNCbn3YMaKM1cWHWfFwOop2L-HQtG3xW1y",
+        "score": 3.9,
+        "installs": "10,000+",
+        "url": "https://play.google.com/store/apps/details?id=com.digitaltool.mobiletoolbox.smarttoolbox&hl=en&gl=us",
+        "description": "150+ essential tools in one app. PDF, Calc, Unit Converter & more, Works Offline..."
+    },
+    {
+        "title": "Utility Tools Hub",
+        "icon": "https://play-lh.googleusercontent.com/OCPUIT3SfdHJs6eQHdncusiEGMUk742kkt6BxhCGUEbeXuFZuaFcB6FVgF0o9k8czqNbazBFmJsE3baz8OK9qQ",
+        "score": 4.0,
+        "installs": "1+",
+        "url": "https://play.google.com/store/apps/details?id=com.app.utilitytoolshub&hl=en&gl=us",
+        "description": "Access calculators, converters, password tools, colors, and everyday utilities...."
     },
     {
         "title": "IndusInd Bank: Savings A/C, FD",
         "icon": "https://play-lh.googleusercontent.com/Cn6cS0OECBsXmC09JCFCx3P1hvojKsKsowbul7YJTD4FV48zFnB50uB5mc83oLXpVAQYBaJznwT0R8dCv8bGWbg",
-        "score": 4.2,
+        "score": 4.3,
         "installs": "10,000,000+",
         "url": "https://play.google.com/store/apps/details?id=com.indusind.indie&hl=en&gl=us",
         "description": "Savings Account, Fixed Deposit (FD)..."
