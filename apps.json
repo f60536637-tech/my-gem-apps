@@ -26,7 +26,7 @@
     {
         "title": "Google Calendar",
         "icon": "https://play-lh.googleusercontent.com/vEoqLbT_QkYcEaawWBRc22N6i98OUtOUpM1LmKdVs_xx7lCsUyFfV0ZiqoUXjMijUteiBhhN4K5MpoF96FRNOg",
-        "score": 4.6,
+        "score": 4.7,
         "installs": "10,000,000,000+",
         "url": "https://play.google.com/store/apps/details?id=com.google.android.calendar&hl=en&gl=us",
         "description": "Make the most of your day with Google Calendar, part of Google Workspace..."
@@ -66,7 +66,7 @@
     {
         "title": "Claude by Anthropic",
         "icon": "https://play-lh.googleusercontent.com/YeFCFSW5LkBVdsEAL_fjzxDxTbhKz31j1uZUfDbSaCeM0t4Bi3SqyHTWzWsUsZnbwjofXhYajitG_gr2_B2xil8",
-        "score": 4.6,
+        "score": 4.7,
         "installs": "50,000,000+",
         "url": "https://play.google.com/store/apps/details?id=com.anthropic.claude&hl=en&gl=us",
         "description": "Chat with AI: Your smart writing assistant, AI generator, and coding partner...."
@@ -112,12 +112,12 @@
         "description": "The Swiss-Army app for your phone - fast & offline-ready...."
     },
     {
-        "title": "Flex Utility Premium",
-        "icon": "https://play-lh.googleusercontent.com/QSiFVkAisdK_Qz2U4gReFvH6udawk_GBHBwqhU_AaBg-EFVPtf8KViKqKsnGPIElSxzb7-ZNPX8tMJNyM0qP",
-        "score": 4.7,
+        "title": "Eldes Utility tool",
+        "icon": "https://play-lh.googleusercontent.com/t1wrqZgab_egBG-Yk0VRjy7EajvPhpMi7Rbro9jZYLZPl8D91jxmVWcv1XX9JDhgQr1iHvijENP7_0f8qnPP",
+        "score": 4.0,
         "installs": "10,000+",
-        "url": "https://play.google.com/store/apps/details?id=us.flexswag.flexutilitypremium&hl=en&gl=us",
-        "description": "The Ultimate Flex Drivers Utility App - Convenient Tapping & Block Filters..."
+        "url": "https://play.google.com/store/apps/details?id=org.eldes.tool&hl=en&gl=us",
+        "description": "Configure new generation Eldes hybrid systems...."
     },
     {
         "title": "Tooly Toolbox All Tools In One",
@@ -128,12 +128,12 @@
         "description": "All-in-one smart tool box with converters, utilities & AI productivity tools...."
     },
     {
-        "title": "Eldes Utility tool",
-        "icon": "https://play-lh.googleusercontent.com/t1wrqZgab_egBG-Yk0VRjy7EajvPhpMi7Rbro9jZYLZPl8D91jxmVWcv1XX9JDhgQr1iHvijENP7_0f8qnPP",
-        "score": 4.0,
+        "title": "Flex Utility Premium",
+        "icon": "https://play-lh.googleusercontent.com/QSiFVkAisdK_Qz2U4gReFvH6udawk_GBHBwqhU_AaBg-EFVPtf8KViKqKsnGPIElSxzb7-ZNPX8tMJNyM0qP",
+        "score": 4.7,
         "installs": "10,000+",
-        "url": "https://play.google.com/store/apps/details?id=org.eldes.tool&hl=en&gl=us",
-        "description": "Configure new generation Eldes hybrid systems...."
+        "url": "https://play.google.com/store/apps/details?id=us.flexswag.flexutilitypremium&hl=en&gl=us",
+        "description": "The Ultimate Flex Drivers Utility App - Convenient Tapping & Block Filters..."
     },
     {
         "title": "Tooly – All Smart Tools & AI",
@@ -144,20 +144,20 @@
         "description": "100+ smart utilities, AI tools & everyday solutions in one app...."
     },
     {
-        "title": "Power Utility Suite JE Toolkit",
-        "icon": "https://play-lh.googleusercontent.com/V54k70HDQvybfrRqIr50VIszKAlQNZpPmNNpNK00gXvRCu36Wz7bAmIo25lERrvhMt5Tw8fRR2xYuLURYyMUnRg",
-        "score": 4.0,
-        "installs": "1,000+",
-        "url": "https://play.google.com/store/apps/details?id=com.axcedeee.theftcalculator&hl=en&gl=us",
-        "description": "The all-in-one field engineering toolkit — estimates, maps, calculations & more...."
-    },
-    {
         "title": "All Smart Tools - Daily Uses",
         "icon": "https://play-lh.googleusercontent.com/QF48zb-hS1I41jeluuOMTuChhDzHHbqaD4KiEZHRxbVlVMndnDqVVUOhhwotCAFaVwNgQPXFtbAHKz2S3rFKeA",
         "score": 3.9,
         "installs": "50,000+",
         "url": "https://play.google.com/store/apps/details?id=com.sm.allsmarttools&hl=en&gl=us",
         "description": "125+ daily utility tools: converter, scanner, calculator & more..."
+    },
+    {
+        "title": "Omni Tools – All in One Tools",
+        "icon": "https://play-lh.googleusercontent.com/UZJUdRWQVD7kS9LtJSwCBZeQwOWflOfrB7XxB4vv_nvxCNmJczdik1elEOjUS8xvpDbgIWKIXBFDM33I8I5Bsg",
+        "score": 4.0,
+        "installs": "5,000+",
+        "url": "https://play.google.com/store/apps/details?id=com.tss.omnitools&hl=en&gl=us",
+        "description": "61 Free Tools: Scanner, Calculator, PDF, Finance & Health Suite. 100% Offline...."
     },
     {
         "title": "IndusInd Bank: Savings A/C, FD",
@@ -224,20 +224,20 @@
         "description": "Indus allows Australian's to invest directly in the world’s fastest economy...."
     },
     {
-        "title": "IPO INDIE - Info & Allotment",
-        "icon": "https://play-lh.googleusercontent.com/ytB3aNDgQVpQirCAkXV8q0OcQmweXHSNJ-rj36auVYORsGH00Q4E6PkgWlJK8KJCG3ejU_CgrAvYC7W6uV-Upw",
-        "score": 4.0,
-        "installs": "1,000+",
-        "url": "https://play.google.com/store/apps/details?id=com.twinthink.ipoindex&hl=en&gl=us",
-        "description": "IPO INDIE is your simple and reliable companion for tracking MainBoard IPOs...."
-    },
-    {
         "title": "IndusDIRECT Corporate",
         "icon": "https://play-lh.googleusercontent.com/umYsbr-uKSPVTMEGpAskIRhCFdG-iUKpMzIQIKyhrv0ILkgF2kDkrJkTPFGfGd6apRznwSWUBL3bHFVe8b0s",
         "score": 4.0,
         "installs": "10,000+",
         "url": "https://play.google.com/store/apps/details?id=com.indusind.corporate&hl=en&gl=us",
         "description": "Secure corporate banking on-the-go with cash and trade services...."
+    },
+    {
+        "title": "IPO INDIE - Info & Allotment",
+        "icon": "https://play-lh.googleusercontent.com/ytB3aNDgQVpQirCAkXV8q0OcQmweXHSNJ-rj36auVYORsGH00Q4E6PkgWlJK8KJCG3ejU_CgrAvYC7W6uV-Upw",
+        "score": 4.0,
+        "installs": "1,000+",
+        "url": "https://play.google.com/store/apps/details?id=com.twinthink.ipoindex&hl=en&gl=us",
+        "description": "IPO INDIE is your simple and reliable companion for tracking MainBoard IPOs...."
     },
     {
         "title": "NFC.cool Tools Reader & Writer",
@@ -291,7 +291,7 @@
         "title": "Strong Cool",
         "icon": "https://play-lh.googleusercontent.com/fOCDI0RcDsQWzvuW6nsEKUWEYwSTLj1HX_PwO2lMgbb1m-RynysuPl7Rh8YnpnCoGy-3-RAJNl4eImzoBRNogw",
         "score": 4.0,
-        "installs": "10+",
+        "installs": "50+",
         "url": "https://play.google.com/store/apps/details?id=com.strongcool.mobile&hl=en&gl=us",
         "description": "Shop refrigeration and AC spare parts, compressors, and copper easily...."
     },
@@ -304,11 +304,11 @@
         "description": "150+ essential tools in one app. PDF, Calc, Unit Converter & more, Works Offline..."
     },
     {
-        "title": "Chippy Tools: Carpentry Calc",
-        "icon": "https://play-lh.googleusercontent.com/4cJpgaLPiDDpho0zs5t8SoHRjfd4WC4p2lYzQB_tPHcQDmqPhLXRsuMi5qutO5q9uZWXLIpxMnO6zLZ4wnhl",
-        "score": 3.5,
-        "installs": "50,000+",
-        "url": "https://play.google.com/store/apps/details?id=tools.chippy&hl=en&gl=us",
-        "description": "Construction & framing calculator: stairs, concrete, roof pitch & feet-inches...."
+        "title": "Smart Tools - All In One",
+        "icon": "https://play-lh.googleusercontent.com/5ICBja3ydraF98pbG-E08J2Yi8n42ysnA_gmmNd_0K_rOH3HeVmhSQ0c9JgLkqASv4nANubZUaB0XBZnT6p2",
+        "score": 4.5,
+        "installs": "1,000,000+",
+        "url": "https://play.google.com/store/apps/details?id=com.pcmehanik.smarttoolbox&hl=en&gl=us",
+        "description": "Useful kit of tools with carpenter, construction, measure tools and utilities...."
     }
 ]
