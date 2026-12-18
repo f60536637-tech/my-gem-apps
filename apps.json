@@ -1,13 +1,5 @@
 [
     {
-        "title": "Todoist: To Do List & Calendar",
-        "icon": "https://play-lh.googleusercontent.com/03uYCmB2qWmmr-rIL8X_gj20wdIxLPW3bmqf1ZSNlwf_ZjuQYGnNnOB-8ig2CBzwqyf5meCgOgUEzxvC1QY6rg",
-        "score": 4.6,
-        "installs": "50,000,000+",
-        "url": "https://play.google.com/store/apps/details?id=com.todoist&hl=en&gl=us",
-        "description": "Organize tasks, capture ideas by voice, and keep your teamwork on the same page...."
-    },
-    {
         "title": "ChatGPT",
         "icon": "https://play-lh.googleusercontent.com/T9J8e9oxxPd600j_KPM4KK2GHfNpUpGBdTy8lHPXBXpOUfGusRuZXj0UMgFNrP8we6LVt9V-AibEgcLootE6VK4",
         "score": 4.8,
@@ -32,6 +24,14 @@
         "description": "Make the most of your day with Google Calendar, part of Google Workspace..."
     },
     {
+        "title": "Google Keep - Notes and lists",
+        "icon": "https://play-lh.googleusercontent.com/0AM0MfDO-MWUAKwg8vpbftm7GqvEW1JfLGHCgwsgIemF6hMW61XOVnnNDHCGeRMiYZtVaxV2M-AYoP_zMoJt6w",
+        "score": 4.7,
+        "installs": "1,000,000,000+",
+        "url": "https://play.google.com/store/apps/details?id=com.google.android.keep&hl=en&gl=us",
+        "description": "Google Keep..."
+    },
+    {
         "title": "Microsoft Copilot",
         "icon": "https://play-lh.googleusercontent.com/LO0qJeIk4uKo6HJB5fkMpipB9x4BedNr0YegnCJKOxsX8SNZIoY-NC8-KL-cLQyUgmmKFyZRa0cdyaNkDsyBveg",
         "score": 4.4,
@@ -40,12 +40,12 @@
         "description": "Work smarter with intelligence for writing, planning, organizing & productivity...."
     },
     {
-        "title": "Claude by Anthropic",
-        "icon": "https://play-lh.googleusercontent.com/YeFCFSW5LkBVdsEAL_fjzxDxTbhKz31j1uZUfDbSaCeM0t4Bi3SqyHTWzWsUsZnbwjofXhYajitG_gr2_B2xil8",
-        "score": 4.7,
+        "title": "Todoist: To Do List & Calendar",
+        "icon": "https://play-lh.googleusercontent.com/03uYCmB2qWmmr-rIL8X_gj20wdIxLPW3bmqf1ZSNlwf_ZjuQYGnNnOB-8ig2CBzwqyf5meCgOgUEzxvC1QY6rg",
+        "score": 4.6,
         "installs": "50,000,000+",
-        "url": "https://play.google.com/store/apps/details?id=com.anthropic.claude&hl=en&gl=us",
-        "description": "Chat with AI: Your smart writing assistant, AI generator, and coding partner...."
+        "url": "https://play.google.com/store/apps/details?id=com.todoist&hl=en&gl=us",
+        "description": "Organize tasks, capture ideas by voice, and keep your teamwork on the same page...."
     },
     {
         "title": "Acrobat Reader: PDF Converter",
@@ -64,12 +64,12 @@
         "description": "Increase productivity! Make a daily to do list, create a reminder & share notes!..."
     },
     {
-        "title": "Google Keep - Notes and lists",
-        "icon": "https://play-lh.googleusercontent.com/0AM0MfDO-MWUAKwg8vpbftm7GqvEW1JfLGHCgwsgIemF6hMW61XOVnnNDHCGeRMiYZtVaxV2M-AYoP_zMoJt6w",
+        "title": "Claude by Anthropic",
+        "icon": "https://play-lh.googleusercontent.com/YeFCFSW5LkBVdsEAL_fjzxDxTbhKz31j1uZUfDbSaCeM0t4Bi3SqyHTWzWsUsZnbwjofXhYajitG_gr2_B2xil8",
         "score": 4.7,
-        "installs": "1,000,000,000+",
-        "url": "https://play.google.com/store/apps/details?id=com.google.android.keep&hl=en&gl=us",
-        "description": "Google Keep..."
+        "installs": "50,000,000+",
+        "url": "https://play.google.com/store/apps/details?id=com.anthropic.claude&hl=en&gl=us",
+        "description": "Chat with AI: Your smart writing assistant, AI generator, and coding partner...."
     },
     {
         "title": "Google Drive",
@@ -112,14 +112,6 @@
         "description": "The Swiss-Army app for your phone - fast & offline-ready...."
     },
     {
-        "title": "Flex Utility Premium",
-        "icon": "https://play-lh.googleusercontent.com/QSiFVkAisdK_Qz2U4gReFvH6udawk_GBHBwqhU_AaBg-EFVPtf8KViKqKsnGPIElSxzb7-ZNPX8tMJNyM0qP",
-        "score": 4.7,
-        "installs": "10,000+",
-        "url": "https://play.google.com/store/apps/details?id=us.flexswag.flexutilitypremium&hl=en&gl=us",
-        "description": "The Ultimate Flex Drivers Utility App - Convenient Tapping & Block Filters..."
-    },
-    {
         "title": "Tooly Toolbox All Tools In One",
         "icon": "https://play-lh.googleusercontent.com/3cC0TdImz_yFG1VFu_hDbHhsy0kGPgijsoffE_1gVjlmAOYMVzQfGmGa50m3JyyYbiqENSeveS0bNcLSNbnB",
         "score": 4.2,
@@ -128,12 +120,12 @@
         "description": "All-in-one smart tool box with converters, utilities & AI productivity tools...."
     },
     {
-        "title": "Eldes Utility tool",
-        "icon": "https://play-lh.googleusercontent.com/t1wrqZgab_egBG-Yk0VRjy7EajvPhpMi7Rbro9jZYLZPl8D91jxmVWcv1XX9JDhgQr1iHvijENP7_0f8qnPP",
-        "score": 4.0,
+        "title": "Toolive - Productivity Tools",
+        "icon": "https://play-lh.googleusercontent.com/WJYTlEFMNh9A_deI2aCxE7FYmllS5JeOttrCsv9S5NfBqzNvWWhNCbn3YMaKM1cWHWfFwOop2L-HQtG3xW1y",
+        "score": 3.9,
         "installs": "10,000+",
-        "url": "https://play.google.com/store/apps/details?id=org.eldes.tool&hl=en&gl=us",
-        "description": "Configure new generation Eldes hybrid systems...."
+        "url": "https://play.google.com/store/apps/details?id=com.digitaltool.mobiletoolbox.smarttoolbox&hl=en&gl=us",
+        "description": "150+ essential tools in one app. PDF, Calc, Unit Converter & more, Works Offline..."
     },
     {
         "title": "Tooly – All Smart Tools & AI",
@@ -144,12 +136,20 @@
         "description": "100+ smart utilities, AI tools & everyday solutions in one app...."
     },
     {
-        "title": "All Smart Tools - Daily Uses",
-        "icon": "https://play-lh.googleusercontent.com/QF48zb-hS1I41jeluuOMTuChhDzHHbqaD4KiEZHRxbVlVMndnDqVVUOhhwotCAFaVwNgQPXFtbAHKz2S3rFKeA",
-        "score": 3.9,
-        "installs": "50,000+",
-        "url": "https://play.google.com/store/apps/details?id=com.sm.allsmarttools&hl=en&gl=us",
-        "description": "125+ daily utility tools: converter, scanner, calculator & more..."
+        "title": "Eldes Utility tool",
+        "icon": "https://play-lh.googleusercontent.com/t1wrqZgab_egBG-Yk0VRjy7EajvPhpMi7Rbro9jZYLZPl8D91jxmVWcv1XX9JDhgQr1iHvijENP7_0f8qnPP",
+        "score": 4.0,
+        "installs": "10,000+",
+        "url": "https://play.google.com/store/apps/details?id=org.eldes.tool&hl=en&gl=us",
+        "description": "Configure new generation Eldes hybrid systems...."
+    },
+    {
+        "title": "ToolBox Pro: All-in-One Tools",
+        "icon": "https://play-lh.googleusercontent.com/iWD89fAtnf21NWkQAEPznVMYhmNY50l2sLy6Fy48xyIYM76XUHRd7Fg2Ku3_PtmL21Lo-ITu1rv2xlyxTdKA",
+        "score": 4.7,
+        "installs": "5,000+",
+        "url": "https://play.google.com/store/apps/details?id=com.toolboxpro.app&hl=en&gl=us",
+        "description": "110+ tools in one app: calculators, converters, phone tests and more..."
     },
     {
         "title": "Omni Tools – All in One Tools",
@@ -216,6 +216,14 @@
         "description": "Digital Rupee (e₹) powered by IndusInd Bank, to propagate RBI’s CBDC Network..."
     },
     {
+        "title": "IPO INDIE - Info & Allotment",
+        "icon": "https://play-lh.googleusercontent.com/ytB3aNDgQVpQirCAkXV8q0OcQmweXHSNJ-rj36auVYORsGH00Q4E6PkgWlJK8KJCG3ejU_CgrAvYC7W6uV-Upw",
+        "score": 4.0,
+        "installs": "1,000+",
+        "url": "https://play.google.com/store/apps/details?id=com.twinthink.ipoindex&hl=en&gl=us",
+        "description": "IPO INDIE is your simple and reliable companion for tracking MainBoard IPOs...."
+    },
+    {
         "title": "Indus: Invest In India From AU",
         "icon": "https://play-lh.googleusercontent.com/vuVtdf6ZMxTzc5oaOHBTuqtmZ7T-v_E2UMXEM5Lw3RzhmUyzLENWegfzA9G7wqfUl01o8EWrKiv6SxM0L3IJNA",
         "score": 4.0,
@@ -232,28 +240,12 @@
         "description": "Secure corporate banking on-the-go with cash and trade services...."
     },
     {
-        "title": "IPO INDIE - Info & Allotment",
-        "icon": "https://play-lh.googleusercontent.com/ytB3aNDgQVpQirCAkXV8q0OcQmweXHSNJ-rj36auVYORsGH00Q4E6PkgWlJK8KJCG3ejU_CgrAvYC7W6uV-Upw",
-        "score": 4.0,
-        "installs": "1,000+",
-        "url": "https://play.google.com/store/apps/details?id=com.twinthink.ipoindex&hl=en&gl=us",
-        "description": "IPO INDIE is your simple and reliable companion for tracking MainBoard IPOs...."
-    },
-    {
         "title": "NFC.cool Tools Reader & Writer",
         "icon": "https://play-lh.googleusercontent.com/J89VeGBr5YzG1R70nOKbSb9JtNpedIH-v8XWjmmq4bg_faSYysAD6AUsB-4GFIRS24BsseSwKvsHAw0VLY2g",
         "score": 3.9,
         "installs": "100,000+",
         "url": "https://play.google.com/store/apps/details?id=cool.nfc&hl=en&gl=us",
         "description": "Read, write, copy & analyze NFC - Amiibo, OpenPrintTag, NFC Safe, Tap Counter..."
-    },
-    {
-        "title": "Cool VPN Pro: Secure VPN Proxy",
-        "icon": "https://play-lh.googleusercontent.com/CWnf2Hi0NobgV37Z1_mNqaKPLgUArKjHbh99MFt5goPR1BPA64EcgIPPeRtDvTOmmSliUVEaQdb1VnA6f1D2",
-        "score": 4.6,
-        "installs": "50,000,000+",
-        "url": "https://play.google.com/store/apps/details?id=cc.coolline.client.pro&hl=en&gl=us",
-        "description": "Super fast and unlimited VPN proxy. Secure proxy for Chat, Video and Gaming...."
     },
     {
         "title": "Navy COOL",
@@ -264,20 +256,20 @@
         "description": "Top tools from Navy COOL, the Navy's Credentialing Opportunities On-Line website..."
     },
     {
+        "title": "Cool VPN Pro: Secure VPN Proxy",
+        "icon": "https://play-lh.googleusercontent.com/CWnf2Hi0NobgV37Z1_mNqaKPLgUArKjHbh99MFt5goPR1BPA64EcgIPPeRtDvTOmmSliUVEaQdb1VnA6f1D2",
+        "score": 4.6,
+        "installs": "50,000,000+",
+        "url": "https://play.google.com/store/apps/details?id=cc.coolline.client.pro&hl=en&gl=us",
+        "description": "Super fast and unlimited VPN proxy. Secure proxy for Chat, Video and Gaming...."
+    },
+    {
         "title": "ColabTools",
         "icon": "https://play-lh.googleusercontent.com/tatqtLtP99Ijj-bpKG0Ky9IR7vjLtZcU9JKiZAke71NaAzl11Me5cOAuU0H-6THphUhQ_ZJcHQWtyMe3re2u",
         "score": 4.0,
         "installs": "5,000+",
         "url": "https://play.google.com/store/apps/details?id=com.colabtools.app&hl=en&gl=us",
         "description": "ColabTools is an enterprise-level construction management app...."
-    },
-    {
-        "title": "Cool Black Launcher Theme",
-        "icon": "https://play-lh.googleusercontent.com/1G4ukWA1T5I3O8TrajzNem4gWSOuvsTNIrsuS3-8uSyamIB-vpQHbmFH4VD_1ZhVJt9s52DjvedMqzRMvpoAow",
-        "score": 4.5,
-        "installs": "1,000,000+",
-        "url": "https://play.google.com/store/apps/details?id=com.launcher.smart.cool.black.theme&hl=en&gl=us",
-        "description": "Cool Black Launcher Theme to Make your phone stylish..."
     },
     {
         "title": "Ref Tools",
@@ -288,12 +280,12 @@
         "description": "The all-in-one app for air conditioning and refrigeration technicians...."
     },
     {
-        "title": "Strong Cool",
-        "icon": "https://play-lh.googleusercontent.com/fOCDI0RcDsQWzvuW6nsEKUWEYwSTLj1HX_PwO2lMgbb1m-RynysuPl7Rh8YnpnCoGy-3-RAJNl4eImzoBRNogw",
-        "score": 4.0,
-        "installs": "50+",
-        "url": "https://play.google.com/store/apps/details?id=com.strongcool.mobile&hl=en&gl=us",
-        "description": "Shop refrigeration and AC spare parts, compressors, and copper easily...."
+        "title": "Cool Black Launcher Theme",
+        "icon": "https://play-lh.googleusercontent.com/1G4ukWA1T5I3O8TrajzNem4gWSOuvsTNIrsuS3-8uSyamIB-vpQHbmFH4VD_1ZhVJt9s52DjvedMqzRMvpoAow",
+        "score": 4.5,
+        "installs": "1,000,000+",
+        "url": "https://play.google.com/store/apps/details?id=com.launcher.smart.cool.black.theme&hl=en&gl=us",
+        "description": "Cool Black Launcher Theme to Make your phone stylish..."
     },
     {
         "title": "Toolive - Productivity Tools",
@@ -304,11 +296,19 @@
         "description": "150+ essential tools in one app. PDF, Calc, Unit Converter & more, Works Offline..."
     },
     {
-        "title": "Smart Tools - All In One",
-        "icon": "https://play-lh.googleusercontent.com/5ICBja3ydraF98pbG-E08J2Yi8n42ysnA_gmmNd_0K_rOH3HeVmhSQ0c9JgLkqASv4nANubZUaB0XBZnT6p2",
-        "score": 4.5,
-        "installs": "1,000,000+",
-        "url": "https://play.google.com/store/apps/details?id=com.pcmehanik.smarttoolbox&hl=en&gl=us",
-        "description": "Useful kit of tools with carpenter, construction, measure tools and utilities...."
+        "title": "Strong Cool",
+        "icon": "https://play-lh.googleusercontent.com/fOCDI0RcDsQWzvuW6nsEKUWEYwSTLj1HX_PwO2lMgbb1m-RynysuPl7Rh8YnpnCoGy-3-RAJNl4eImzoBRNogw",
+        "score": 4.0,
+        "installs": "50+",
+        "url": "https://play.google.com/store/apps/details?id=com.strongcool.mobile&hl=en&gl=us",
+        "description": "Shop refrigeration and AC spare parts, compressors, and copper easily...."
+    },
+    {
+        "title": "ToolBox Pro: All-in-One Tools",
+        "icon": "https://play-lh.googleusercontent.com/iWD89fAtnf21NWkQAEPznVMYhmNY50l2sLy6Fy48xyIYM76XUHRd7Fg2Ku3_PtmL21Lo-ITu1rv2xlyxTdKA",
+        "score": 4.7,
+        "installs": "5,000+",
+        "url": "https://play.google.com/store/apps/details?id=com.toolboxpro.app&hl=en&gl=us",
+        "description": "110+ tools in one app: calculators, converters, phone tests and more..."
     }
 ]
