@@ -8,20 +8,20 @@
         "description": "Pomodoro study timer to beat phone addiction, manage ADHD & stay focused...."
     },
     {
-        "title": "ChatGPT",
-        "icon": "https://play-lh.googleusercontent.com/T9J8e9oxxPd600j_KPM4KK2GHfNpUpGBdTy8lHPXBXpOUfGusRuZXj0UMgFNrP8we6LVt9V-AibEgcLootE6VK4",
-        "score": 4.8,
-        "installs": "1,000,000,000+",
-        "url": "https://play.google.com/store/apps/details?id=com.openai.chatgpt&hl=en&gl=us",
-        "description": "Your AI assistant for writing, search, image generation, and more..."
-    },
-    {
         "title": "Google Gemini",
         "icon": "https://play-lh.googleusercontent.com/C64IqPWyFoCZzXVxXVl0Y6mliiNlG_sZJsqul-SBvk9ZL0wJHlU0Eho2wvsBHhho0FT5XQtH55RVGerIwXF_MA",
         "score": 4.6,
         "installs": "1,000,000,000+",
         "url": "https://play.google.com/store/apps/details?id=com.google.android.apps.bard&hl=en&gl=us",
         "description": "Chat to start writing, planning, creating, learning and more with Google AI..."
+    },
+    {
+        "title": "ChatGPT",
+        "icon": "https://play-lh.googleusercontent.com/T9J8e9oxxPd600j_KPM4KK2GHfNpUpGBdTy8lHPXBXpOUfGusRuZXj0UMgFNrP8we6LVt9V-AibEgcLootE6VK4",
+        "score": 4.8,
+        "installs": "1,000,000,000+",
+        "url": "https://play.google.com/store/apps/details?id=com.openai.chatgpt&hl=en&gl=us",
+        "description": "Your AI assistant for writing, search, image generation, and more..."
     },
     {
         "title": "Google Calendar",
@@ -32,20 +32,20 @@
         "description": "Make the most of your day with Google Calendar, part of Google Workspace..."
     },
     {
-        "title": "Google Keep - Notes and lists",
-        "icon": "https://play-lh.googleusercontent.com/0AM0MfDO-MWUAKwg8vpbftm7GqvEW1JfLGHCgwsgIemF6hMW61XOVnnNDHCGeRMiYZtVaxV2M-AYoP_zMoJt6w",
-        "score": 4.7,
-        "installs": "1,000,000,000+",
-        "url": "https://play.google.com/store/apps/details?id=com.google.android.keep&hl=en&gl=us",
-        "description": "Google Keep..."
-    },
-    {
         "title": "Microsoft Copilot",
         "icon": "https://play-lh.googleusercontent.com/LO0qJeIk4uKo6HJB5fkMpipB9x4BedNr0YegnCJKOxsX8SNZIoY-NC8-KL-cLQyUgmmKFyZRa0cdyaNkDsyBveg",
         "score": 4.4,
         "installs": "1,000,000,000+",
         "url": "https://play.google.com/store/apps/details?id=com.microsoft.office.officehubrow&hl=en&gl=us",
         "description": "Work smarter with intelligence for writing, planning, organizing & productivity...."
+    },
+    {
+        "title": "Google Keep - Notes and lists",
+        "icon": "https://play-lh.googleusercontent.com/0AM0MfDO-MWUAKwg8vpbftm7GqvEW1JfLGHCgwsgIemF6hMW61XOVnnNDHCGeRMiYZtVaxV2M-AYoP_zMoJt6w",
+        "score": 4.7,
+        "installs": "1,000,000,000+",
+        "url": "https://play.google.com/store/apps/details?id=com.google.android.keep&hl=en&gl=us",
+        "description": "Google Keep..."
     },
     {
         "title": "Todoist: To Do List & Calendar",
@@ -296,19 +296,19 @@
         "description": "The all-in-one app for air conditioning and refrigeration technicians...."
     },
     {
-        "title": "ToolBox Pro: All-in-One Tools",
-        "icon": "https://play-lh.googleusercontent.com/iWD89fAtnf21NWkQAEPznVMYhmNY50l2sLy6Fy48xyIYM76XUHRd7Fg2Ku3_PtmL21Lo-ITu1rv2xlyxTdKA",
-        "score": 4.7,
-        "installs": "5,000+",
-        "url": "https://play.google.com/store/apps/details?id=com.toolboxpro.app&hl=en&gl=us",
-        "description": "110+ tools in one app: calculators, converters, phone tests and more..."
-    },
-    {
         "title": "Smart Tools - All In One",
         "icon": "https://play-lh.googleusercontent.com/5ICBja3ydraF98pbG-E08J2Yi8n42ysnA_gmmNd_0K_rOH3HeVmhSQ0c9JgLkqASv4nANubZUaB0XBZnT6p2",
         "score": 4.5,
         "installs": "1,000,000+",
         "url": "https://play.google.com/store/apps/details?id=com.pcmehanik.smarttoolbox&hl=en&gl=us",
         "description": "Useful kit of tools with carpenter, construction, measure tools and utilities...."
+    },
+    {
+        "title": "CoolConfig Mobile",
+        "icon": "https://play-lh.googleusercontent.com/Dr5wdFSp74e1r_knfEQDqYG86yJRZ2apits9d8FGLfqpgg9nE3Mv_jMTA6QpJg2OSdwnBjPv7XzCJ2cQDfxxxDE",
+        "score": 4.0,
+        "installs": "5,000+",
+        "url": "https://play.google.com/store/apps/details?id=com.danfoss.coolconfig&hl=en&gl=us",
+        "description": "Easy setup and service of your ICAD B: Danfoss Actuator..."
     }
 ]
