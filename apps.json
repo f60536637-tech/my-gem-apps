@@ -8,14 +8,6 @@
         "description": "Pomodoro study timer to beat phone addiction, manage ADHD & stay focused...."
     },
     {
-        "title": "Google Gemini",
-        "icon": "https://play-lh.googleusercontent.com/C64IqPWyFoCZzXVxXVl0Y6mliiNlG_sZJsqul-SBvk9ZL0wJHlU0Eho2wvsBHhho0FT5XQtH55RVGerIwXF_MA",
-        "score": 4.6,
-        "installs": "1,000,000,000+",
-        "url": "https://play.google.com/store/apps/details?id=com.google.android.apps.bard&hl=en&gl=us",
-        "description": "Chat to start writing, planning, creating, learning and more with Google AI..."
-    },
-    {
         "title": "ChatGPT",
         "icon": "https://play-lh.googleusercontent.com/T9J8e9oxxPd600j_KPM4KK2GHfNpUpGBdTy8lHPXBXpOUfGusRuZXj0UMgFNrP8we6LVt9V-AibEgcLootE6VK4",
         "score": 4.8,
@@ -24,12 +16,12 @@
         "description": "Your AI assistant for writing, search, image generation, and more..."
     },
     {
-        "title": "Google Calendar",
-        "icon": "https://play-lh.googleusercontent.com/vEoqLbT_QkYcEaawWBRc22N6i98OUtOUpM1LmKdVs_xx7lCsUyFfV0ZiqoUXjMijUteiBhhN4K5MpoF96FRNOg",
+        "title": "Google Gemini",
+        "icon": "https://play-lh.googleusercontent.com/C64IqPWyFoCZzXVxXVl0Y6mliiNlG_sZJsqul-SBvk9ZL0wJHlU0Eho2wvsBHhho0FT5XQtH55RVGerIwXF_MA",
         "score": 4.6,
-        "installs": "10,000,000,000+",
-        "url": "https://play.google.com/store/apps/details?id=com.google.android.calendar&hl=en&gl=us",
-        "description": "Make the most of your day with Google Calendar, part of Google Workspace..."
+        "installs": "1,000,000,000+",
+        "url": "https://play.google.com/store/apps/details?id=com.google.android.apps.bard&hl=en&gl=us",
+        "description": "Chat to start writing, planning, creating, learning and more with Google AI..."
     },
     {
         "title": "Microsoft Copilot",
@@ -40,12 +32,20 @@
         "description": "Work smarter with intelligence for writing, planning, organizing & productivity...."
     },
     {
-        "title": "Google Keep - Notes and lists",
-        "icon": "https://play-lh.googleusercontent.com/0AM0MfDO-MWUAKwg8vpbftm7GqvEW1JfLGHCgwsgIemF6hMW61XOVnnNDHCGeRMiYZtVaxV2M-AYoP_zMoJt6w",
+        "title": "Google Calendar",
+        "icon": "https://play-lh.googleusercontent.com/vEoqLbT_QkYcEaawWBRc22N6i98OUtOUpM1LmKdVs_xx7lCsUyFfV0ZiqoUXjMijUteiBhhN4K5MpoF96FRNOg",
+        "score": 4.6,
+        "installs": "10,000,000,000+",
+        "url": "https://play.google.com/store/apps/details?id=com.google.android.calendar&hl=en&gl=us",
+        "description": "Make the most of your day with Google Calendar, part of Google Workspace..."
+    },
+    {
+        "title": "Claude by Anthropic",
+        "icon": "https://play-lh.googleusercontent.com/YeFCFSW5LkBVdsEAL_fjzxDxTbhKz31j1uZUfDbSaCeM0t4Bi3SqyHTWzWsUsZnbwjofXhYajitG_gr2_B2xil8",
         "score": 4.7,
-        "installs": "1,000,000,000+",
-        "url": "https://play.google.com/store/apps/details?id=com.google.android.keep&hl=en&gl=us",
-        "description": "Google Keep..."
+        "installs": "100,000,000+",
+        "url": "https://play.google.com/store/apps/details?id=com.anthropic.claude&hl=en&gl=us",
+        "description": "Chat with AI: Your smart writing assistant, AI generator, and coding partner...."
     },
     {
         "title": "Todoist: To Do List & Calendar",
@@ -72,12 +72,12 @@
         "description": "Increase productivity! Make a daily to do list, create a reminder & share notes!..."
     },
     {
-        "title": "Claude by Anthropic",
-        "icon": "https://play-lh.googleusercontent.com/YeFCFSW5LkBVdsEAL_fjzxDxTbhKz31j1uZUfDbSaCeM0t4Bi3SqyHTWzWsUsZnbwjofXhYajitG_gr2_B2xil8",
-        "score": 4.7,
-        "installs": "100,000,000+",
-        "url": "https://play.google.com/store/apps/details?id=com.anthropic.claude&hl=en&gl=us",
-        "description": "Chat with AI: Your smart writing assistant, AI generator, and coding partner...."
+        "title": "Google Drive",
+        "icon": "https://play-lh.googleusercontent.com/chc-Fx3Qi3BisTZw1aOteYK_XkMHUiXKRbX2Hc8shyFI8pYt7DcyUPzVwLGJKIeKCKDD6nFVhEtUrIaEyzcnmA",
+        "score": 4.3,
+        "installs": "10,000,000,000+",
+        "url": "https://play.google.com/store/apps/details?id=com.google.android.apps.docs&hl=en&gl=us",
+        "description": "Store, access, and share securely with Google Drive, part of Google Workspace...."
     },
     {
         "title": "All Tools: 70+ Utilities",
@@ -144,20 +144,20 @@
         "description": "Tools for calculations, text tasks, planning, and other everyday activities too...."
     },
     {
+        "title": "Eldes Utility tool",
+        "icon": "https://play-lh.googleusercontent.com/t1wrqZgab_egBG-Yk0VRjy7EajvPhpMi7Rbro9jZYLZPl8D91jxmVWcv1XX9JDhgQr1iHvijENP7_0f8qnPP",
+        "score": 4.0,
+        "installs": "10,000+",
+        "url": "https://play.google.com/store/apps/details?id=org.eldes.tool&hl=en&gl=us",
+        "description": "Configure new generation Eldes hybrid systems...."
+    },
+    {
         "title": "IP Tools: Network Utilities",
         "icon": "https://play-lh.googleusercontent.com/iA5wk12Kyuh8olJ6cH_4Ak00lyPhfQa73fP1bBGxLMyNoTvP3Kk-3-rqZ1q-bREhx6IyTNynRfmnIbXMnUsoc_0",
         "score": 4.6,
         "installs": "10,000,000+",
         "url": "https://play.google.com/store/apps/details?id=com.ddm.iptools&hl=en&gl=us",
         "description": "Advanced WiFi Analyzer & Network Scanner. Ping, DNS, ISP, IP tracker..."
-    },
-    {
-        "title": "Omni Tools – All in One Tools",
-        "icon": "https://play-lh.googleusercontent.com/UZJUdRWQVD7kS9LtJSwCBZeQwOWflOfrB7XxB4vv_nvxCNmJczdik1elEOjUS8xvpDbgIWKIXBFDM33I8I5Bsg",
-        "score": 4.0,
-        "installs": "5,000+",
-        "url": "https://play.google.com/store/apps/details?id=com.tss.omnitools&hl=en&gl=us",
-        "description": "61 Free Tools: Scanner, Calculator, PDF, Finance & Health Suite. 100% Offline...."
     },
     {
         "title": "IndusInd Bank: Savings A/C, FD",
@@ -218,7 +218,7 @@
     {
         "title": "Indie Jonas. Great Tomb Raider",
         "icon": "https://play-lh.googleusercontent.com/_2qmPNxUJsThI4KuhuOhjxQli1Zse4kUbI3HAcGttqna3kl4QDnjZgrcHZGfg4Xyzi8DtmthgRGJ0FTRYMGLGsk",
-        "score": 4.6,
+        "score": 4.5,
         "installs": "100,000+",
         "url": "https://play.google.com/store/apps/details?id=com.Stannum.IndieJonasthegreattombraider&hl=en&gl=us",
         "description": "Embark on a journey of discovery and adventure as archaeologist Indy...."
@@ -227,7 +227,7 @@
         "title": "IndusDIRECT Corporate",
         "icon": "https://play-lh.googleusercontent.com/umYsbr-uKSPVTMEGpAskIRhCFdG-iUKpMzIQIKyhrv0ILkgF2kDkrJkTPFGfGd6apRznwSWUBL3bHFVe8b0s",
         "score": 4.0,
-        "installs": "10,000+",
+        "installs": "50,000+",
         "url": "https://play.google.com/store/apps/details?id=com.indusind.corporate&hl=en&gl=us",
         "description": "Secure corporate banking on-the-go with cash and trade services...."
     },
@@ -304,11 +304,11 @@
         "description": "Useful kit of tools with carpenter, construction, measure tools and utilities...."
     },
     {
-        "title": "CoolConfig Mobile",
-        "icon": "https://play-lh.googleusercontent.com/Dr5wdFSp74e1r_knfEQDqYG86yJRZ2apits9d8FGLfqpgg9nE3Mv_jMTA6QpJg2OSdwnBjPv7XzCJ2cQDfxxxDE",
-        "score": 4.0,
+        "title": "ToolBox Pro: All-in-One Tools",
+        "icon": "https://play-lh.googleusercontent.com/iWD89fAtnf21NWkQAEPznVMYhmNY50l2sLy6Fy48xyIYM76XUHRd7Fg2Ku3_PtmL21Lo-ITu1rv2xlyxTdKA",
+        "score": 4.7,
         "installs": "5,000+",
-        "url": "https://play.google.com/store/apps/details?id=com.danfoss.coolconfig&hl=en&gl=us",
-        "description": "Easy setup and service of your ICAD B: Danfoss Actuator..."
+        "url": "https://play.google.com/store/apps/details?id=com.toolboxpro.app&hl=en&gl=us",
+        "description": "110+ tools in one app: calculators, converters, phone tests and more..."
     }
 ]
