@@ -24,6 +24,14 @@
         "description": "Chat to start writing, planning, creating, learning and more with Google AI..."
     },
     {
+        "title": "Claude by Anthropic",
+        "icon": "https://play-lh.googleusercontent.com/YeFCFSW5LkBVdsEAL_fjzxDxTbhKz31j1uZUfDbSaCeM0t4Bi3SqyHTWzWsUsZnbwjofXhYajitG_gr2_B2xil8",
+        "score": 4.7,
+        "installs": "100,000,000+",
+        "url": "https://play.google.com/store/apps/details?id=com.anthropic.claude&hl=en&gl=us",
+        "description": "Chat with AI: Your smart writing assistant, AI generator, and coding partner...."
+    },
+    {
         "title": "Microsoft Copilot",
         "icon": "https://play-lh.googleusercontent.com/LO0qJeIk4uKo6HJB5fkMpipB9x4BedNr0YegnCJKOxsX8SNZIoY-NC8-KL-cLQyUgmmKFyZRa0cdyaNkDsyBveg",
         "score": 4.4,
@@ -34,18 +42,10 @@
     {
         "title": "Google Calendar",
         "icon": "https://play-lh.googleusercontent.com/vEoqLbT_QkYcEaawWBRc22N6i98OUtOUpM1LmKdVs_xx7lCsUyFfV0ZiqoUXjMijUteiBhhN4K5MpoF96FRNOg",
-        "score": 4.6,
+        "score": 4.7,
         "installs": "10,000,000,000+",
         "url": "https://play.google.com/store/apps/details?id=com.google.android.calendar&hl=en&gl=us",
         "description": "Make the most of your day with Google Calendar, part of Google Workspace..."
-    },
-    {
-        "title": "Claude by Anthropic",
-        "icon": "https://play-lh.googleusercontent.com/YeFCFSW5LkBVdsEAL_fjzxDxTbhKz31j1uZUfDbSaCeM0t4Bi3SqyHTWzWsUsZnbwjofXhYajitG_gr2_B2xil8",
-        "score": 4.7,
-        "installs": "100,000,000+",
-        "url": "https://play.google.com/store/apps/details?id=com.anthropic.claude&hl=en&gl=us",
-        "description": "Chat with AI: Your smart writing assistant, AI generator, and coding partner...."
     },
     {
         "title": "Todoist: To Do List & Calendar",
@@ -72,12 +72,12 @@
         "description": "Increase productivity! Make a daily to do list, create a reminder & share notes!..."
     },
     {
-        "title": "Google Drive",
-        "icon": "https://play-lh.googleusercontent.com/chc-Fx3Qi3BisTZw1aOteYK_XkMHUiXKRbX2Hc8shyFI8pYt7DcyUPzVwLGJKIeKCKDD6nFVhEtUrIaEyzcnmA",
-        "score": 4.3,
-        "installs": "10,000,000,000+",
-        "url": "https://play.google.com/store/apps/details?id=com.google.android.apps.docs&hl=en&gl=us",
-        "description": "Store, access, and share securely with Google Drive, part of Google Workspace...."
+        "title": "Google Keep - Notes and lists",
+        "icon": "https://play-lh.googleusercontent.com/0AM0MfDO-MWUAKwg8vpbftm7GqvEW1JfLGHCgwsgIemF6hMW61XOVnnNDHCGeRMiYZtVaxV2M-AYoP_zMoJt6w",
+        "score": 4.7,
+        "installs": "1,000,000,000+",
+        "url": "https://play.google.com/store/apps/details?id=com.google.android.keep&hl=en&gl=us",
+        "description": "Google Keep..."
     },
     {
         "title": "All Tools: 70+ Utilities",
@@ -120,20 +120,12 @@
         "description": "All-in-one smart tool box with converters, utilities & AI productivity tools...."
     },
     {
-        "title": "Flex Utility Premium",
-        "icon": "https://play-lh.googleusercontent.com/QSiFVkAisdK_Qz2U4gReFvH6udawk_GBHBwqhU_AaBg-EFVPtf8KViKqKsnGPIElSxzb7-ZNPX8tMJNyM0qP",
-        "score": 4.7,
-        "installs": "10,000+",
-        "url": "https://play.google.com/store/apps/details?id=us.flexswag.flexutilitypremium&hl=en&gl=us",
-        "description": "The Ultimate Flex Drivers Utility App - Convenient Tapping & Block Filters..."
-    },
-    {
-        "title": "Multi Tools: Utility Toolbox",
-        "icon": "https://play-lh.googleusercontent.com/aC1ee0zKLBp2iHVnOoGZ0mjHQrCLr-PmzgWftV-FWOJYVxQeQ2jTC-to6r2cpItUhyCucPqZ8cyjlmEvnYAveZM",
-        "score": 4.0,
-        "installs": "10+",
-        "url": "https://play.google.com/store/apps/details?id=yan.multitools&hl=en&gl=us",
-        "description": "50 offline tools: calculator, converter, QR scanner, compass, flashlight, NFC..."
+        "title": "IP Tools: Network Utilities",
+        "icon": "https://play-lh.googleusercontent.com/iA5wk12Kyuh8olJ6cH_4Ak00lyPhfQa73fP1bBGxLMyNoTvP3Kk-3-rqZ1q-bREhx6IyTNynRfmnIbXMnUsoc_0",
+        "score": 4.6,
+        "installs": "10,000,000+",
+        "url": "https://play.google.com/store/apps/details?id=com.ddm.iptools&hl=en&gl=us",
+        "description": "Advanced WiFi Analyzer & Network Scanner. Ping, DNS, ISP, IP tracker..."
     },
     {
         "title": "Multi Utility Tools",
@@ -152,12 +144,20 @@
         "description": "Configure new generation Eldes hybrid systems...."
     },
     {
-        "title": "IP Tools: Network Utilities",
-        "icon": "https://play-lh.googleusercontent.com/iA5wk12Kyuh8olJ6cH_4Ak00lyPhfQa73fP1bBGxLMyNoTvP3Kk-3-rqZ1q-bREhx6IyTNynRfmnIbXMnUsoc_0",
-        "score": 4.6,
-        "installs": "10,000,000+",
-        "url": "https://play.google.com/store/apps/details?id=com.ddm.iptools&hl=en&gl=us",
-        "description": "Advanced WiFi Analyzer & Network Scanner. Ping, DNS, ISP, IP tracker..."
+        "title": "Multi Tools: Utility Toolbox",
+        "icon": "https://play-lh.googleusercontent.com/aC1ee0zKLBp2iHVnOoGZ0mjHQrCLr-PmzgWftV-FWOJYVxQeQ2jTC-to6r2cpItUhyCucPqZ8cyjlmEvnYAveZM",
+        "score": 4.0,
+        "installs": "10+",
+        "url": "https://play.google.com/store/apps/details?id=yan.multitools&hl=en&gl=us",
+        "description": "50 offline tools: calculator, converter, QR scanner, compass, flashlight, NFC..."
+    },
+    {
+        "title": "All Smart Tools - Daily Uses",
+        "icon": "https://play-lh.googleusercontent.com/QF48zb-hS1I41jeluuOMTuChhDzHHbqaD4KiEZHRxbVlVMndnDqVVUOhhwotCAFaVwNgQPXFtbAHKz2S3rFKeA",
+        "score": 3.9,
+        "installs": "50,000+",
+        "url": "https://play.google.com/store/apps/details?id=com.sm.allsmarttools&hl=en&gl=us",
+        "description": "125+ daily utility tools: converter, scanner, calculator & more..."
     },
     {
         "title": "IndusInd Bank: Savings A/C, FD",
@@ -176,14 +176,6 @@
         "description": "Experience Better Business Banking: Manage Current Ac, Loan & Merchant Solutions..."
     },
     {
-        "title": "Indies' Lies",
-        "icon": "https://play-lh.googleusercontent.com/3Q4FxTcYES_b5AW8ufGg07YZrF6_cHcmmHlwCPs97kKEhAmq5hrM3cZchEEpCVNhgIFhHc6CsBv7YsCJN5GqaA",
-        "score": 4.3,
-        "installs": "500,000+",
-        "url": "https://play.google.com/store/apps/details?id=com.yokagame.ProjectS&hl=en&gl=us",
-        "description": "Indies' Lies is a single-player roguelike deck building game...."
-    },
-    {
         "title": "Indie Shuffle - New Songs",
         "icon": "https://play-lh.googleusercontent.com/5T3t1ALVTW_YUO_2RujVXqo_RdGzwfEt1J60vvtdfpFDwJAb9labsB8S0KgXqLAYHghWWat44M2yRyQeFURz_g",
         "score": 4.3,
@@ -192,12 +184,12 @@
         "description": "Indie Shuffle's free smart playlists are the first step in your music discovery...."
     },
     {
-        "title": "IndusInd Insurance",
-        "icon": "https://play-lh.googleusercontent.com/Clb2YIDpNFd4iG2fBFtNADnd8Ktd2LcRpdX6uiQWwKpb9TMeVm44z4sZ4k_esN81RkNanaz_2TZgwoXfcIc65A",
-        "score": 3.6,
-        "installs": "1,000,000+",
-        "url": "https://play.google.com/store/apps/details?id=com.rgi.customerapp.live&hl=en&gl=us",
-        "description": "IndusInd Insurance App (formerly Reliance Self-i) by IndusInd General Insurance..."
+        "title": "Indies' Lies",
+        "icon": "https://play-lh.googleusercontent.com/3Q4FxTcYES_b5AW8ufGg07YZrF6_cHcmmHlwCPs97kKEhAmq5hrM3cZchEEpCVNhgIFhHc6CsBv7YsCJN5GqaA",
+        "score": 4.3,
+        "installs": "500,000+",
+        "url": "https://play.google.com/store/apps/details?id=com.yokagame.ProjectS&hl=en&gl=us",
+        "description": "Indies' Lies is a single-player roguelike deck building game...."
     },
     {
         "title": "Indie Goes Oracle Cards",
@@ -206,6 +198,14 @@
         "installs": "100,000+",
         "url": "https://play.google.com/store/apps/details?id=air.com.indiegoes.oraclecards&hl=en&gl=us",
         "description": "Discover a large collection of oracle decks, and try them for free!..."
+    },
+    {
+        "title": "IndusInd Insurance",
+        "icon": "https://play-lh.googleusercontent.com/Clb2YIDpNFd4iG2fBFtNADnd8Ktd2LcRpdX6uiQWwKpb9TMeVm44z4sZ4k_esN81RkNanaz_2TZgwoXfcIc65A",
+        "score": 3.6,
+        "installs": "1,000,000+",
+        "url": "https://play.google.com/store/apps/details?id=com.rgi.customerapp.live&hl=en&gl=us",
+        "description": "IndusInd Insurance App (formerly Reliance Self-i) by IndusInd General Insurance..."
     },
     {
         "title": "Digital Rupee by IndusInd Bank",
@@ -248,12 +248,12 @@
         "description": "Read, write, copy & analyze NFC - Amiibo, OpenPrintTag, NFC Safe, Tap Counter..."
     },
     {
-        "title": "ColabTools",
-        "icon": "https://play-lh.googleusercontent.com/tatqtLtP99Ijj-bpKG0Ky9IR7vjLtZcU9JKiZAke71NaAzl11Me5cOAuU0H-6THphUhQ_ZJcHQWtyMe3re2u",
-        "score": 4.0,
-        "installs": "5,000+",
-        "url": "https://play.google.com/store/apps/details?id=com.colabtools.app&hl=en&gl=us",
-        "description": "ColabTools is an enterprise-level construction management app...."
+        "title": "Cool VPN Pro: Secure VPN Proxy",
+        "icon": "https://play-lh.googleusercontent.com/CWnf2Hi0NobgV37Z1_mNqaKPLgUArKjHbh99MFt5goPR1BPA64EcgIPPeRtDvTOmmSliUVEaQdb1VnA6f1D2",
+        "score": 4.6,
+        "installs": "50,000,000+",
+        "url": "https://play.google.com/store/apps/details?id=cc.coolline.client.pro&hl=en&gl=us",
+        "description": "Super fast and unlimited VPN proxy. Secure proxy for Chat, Video and Gaming...."
     },
     {
         "title": "Navy COOL",
@@ -264,12 +264,12 @@
         "description": "Top tools from Navy COOL, the Navy's Credentialing Opportunities On-Line website..."
     },
     {
-        "title": "Cool VPN Pro: Secure VPN Proxy",
-        "icon": "https://play-lh.googleusercontent.com/CWnf2Hi0NobgV37Z1_mNqaKPLgUArKjHbh99MFt5goPR1BPA64EcgIPPeRtDvTOmmSliUVEaQdb1VnA6f1D2",
-        "score": 4.6,
-        "installs": "50,000,000+",
-        "url": "https://play.google.com/store/apps/details?id=cc.coolline.client.pro&hl=en&gl=us",
-        "description": "Super fast and unlimited VPN proxy. Secure proxy for Chat, Video and Gaming...."
+        "title": "ColabTools",
+        "icon": "https://play-lh.googleusercontent.com/tatqtLtP99Ijj-bpKG0Ky9IR7vjLtZcU9JKiZAke71NaAzl11Me5cOAuU0H-6THphUhQ_ZJcHQWtyMe3re2u",
+        "score": 4.0,
+        "installs": "5,000+",
+        "url": "https://play.google.com/store/apps/details?id=com.colabtools.app&hl=en&gl=us",
+        "description": "ColabTools is an enterprise-level construction management app...."
     },
     {
         "title": "Cool Black Launcher Theme",
@@ -280,22 +280,6 @@
         "description": "Cool Black Launcher Theme to Make your phone stylish..."
     },
     {
-        "title": "Toolive - Productivity Tools",
-        "icon": "https://play-lh.googleusercontent.com/WJYTlEFMNh9A_deI2aCxE7FYmllS5JeOttrCsv9S5NfBqzNvWWhNCbn3YMaKM1cWHWfFwOop2L-HQtG3xW1y",
-        "score": 3.9,
-        "installs": "10,000+",
-        "url": "https://play.google.com/store/apps/details?id=com.digitaltool.mobiletoolbox.smarttoolbox&hl=en&gl=us",
-        "description": "150+ essential tools in one app. PDF, Calc, Unit Converter & more, Works Offline..."
-    },
-    {
-        "title": "Ref Tools",
-        "icon": "https://play-lh.googleusercontent.com/tNI8sRoHH1aWBbsZPDiX4_FliCb5U9qFrUYQOHvX29g0ufA9TcW2EwvOmwml1SxhyLpDxoxH56L4lF6zw4m4bQ",
-        "score": 4.7,
-        "installs": "1,000,000+",
-        "url": "https://play.google.com/store/apps/details?id=com.danfoss.koolapp&hl=en&gl=us",
-        "description": "The all-in-one app for air conditioning and refrigeration technicians...."
-    },
-    {
         "title": "Smart Tools - All In One",
         "icon": "https://play-lh.googleusercontent.com/5ICBja3ydraF98pbG-E08J2Yi8n42ysnA_gmmNd_0K_rOH3HeVmhSQ0c9JgLkqASv4nANubZUaB0XBZnT6p2",
         "score": 4.5,
@@ -304,11 +288,27 @@
         "description": "Useful kit of tools with carpenter, construction, measure tools and utilities...."
     },
     {
+        "title": "Toolive - Productivity Tools",
+        "icon": "https://play-lh.googleusercontent.com/WJYTlEFMNh9A_deI2aCxE7FYmllS5JeOttrCsv9S5NfBqzNvWWhNCbn3YMaKM1cWHWfFwOop2L-HQtG3xW1y",
+        "score": 3.9,
+        "installs": "10,000+",
+        "url": "https://play.google.com/store/apps/details?id=com.digitaltool.mobiletoolbox.smarttoolbox&hl=en&gl=us",
+        "description": "150+ essential tools in one app. PDF, Calc, Unit Converter & more, Works Offline..."
+    },
+    {
         "title": "ToolBox Pro: All-in-One Tools",
         "icon": "https://play-lh.googleusercontent.com/iWD89fAtnf21NWkQAEPznVMYhmNY50l2sLy6Fy48xyIYM76XUHRd7Fg2Ku3_PtmL21Lo-ITu1rv2xlyxTdKA",
         "score": 4.7,
         "installs": "5,000+",
         "url": "https://play.google.com/store/apps/details?id=com.toolboxpro.app&hl=en&gl=us",
         "description": "110+ tools in one app: calculators, converters, phone tests and more..."
+    },
+    {
+        "title": "Ref Tools",
+        "icon": "https://play-lh.googleusercontent.com/tNI8sRoHH1aWBbsZPDiX4_FliCb5U9qFrUYQOHvX29g0ufA9TcW2EwvOmwml1SxhyLpDxoxH56L4lF6zw4m4bQ",
+        "score": 4.7,
+        "installs": "1,000,000+",
+        "url": "https://play.google.com/store/apps/details?id=com.danfoss.koolapp&hl=en&gl=us",
+        "description": "The all-in-one app for air conditioning and refrigeration technicians...."
     }
 ]
