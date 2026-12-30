@@ -136,14 +136,6 @@
         "description": "Tools for calculations, text tasks, planning, and other everyday activities too...."
     },
     {
-        "title": "Eldes Utility tool",
-        "icon": "https://play-lh.googleusercontent.com/t1wrqZgab_egBG-Yk0VRjy7EajvPhpMi7Rbro9jZYLZPl8D91jxmVWcv1XX9JDhgQr1iHvijENP7_0f8qnPP",
-        "score": 4.0,
-        "installs": "10,000+",
-        "url": "https://play.google.com/store/apps/details?id=org.eldes.tool&hl=en&gl=us",
-        "description": "Configure new generation Eldes hybrid systems...."
-    },
-    {
         "title": "Multi Tools: Utility Toolbox",
         "icon": "https://play-lh.googleusercontent.com/aC1ee0zKLBp2iHVnOoGZ0mjHQrCLr-PmzgWftV-FWOJYVxQeQ2jTC-to6r2cpItUhyCucPqZ8cyjlmEvnYAveZM",
         "score": 4.0,
@@ -152,12 +144,20 @@
         "description": "50 offline tools: calculator, converter, QR scanner, compass, flashlight, NFC..."
     },
     {
-        "title": "All Smart Tools - Daily Uses",
-        "icon": "https://play-lh.googleusercontent.com/QF48zb-hS1I41jeluuOMTuChhDzHHbqaD4KiEZHRxbVlVMndnDqVVUOhhwotCAFaVwNgQPXFtbAHKz2S3rFKeA",
-        "score": 3.9,
-        "installs": "50,000+",
-        "url": "https://play.google.com/store/apps/details?id=com.sm.allsmarttools&hl=en&gl=us",
-        "description": "125+ daily utility tools: converter, scanner, calculator & more..."
+        "title": "Flex Utility Premium",
+        "icon": "https://play-lh.googleusercontent.com/QSiFVkAisdK_Qz2U4gReFvH6udawk_GBHBwqhU_AaBg-EFVPtf8KViKqKsnGPIElSxzb7-ZNPX8tMJNyM0qP",
+        "score": 4.7,
+        "installs": "10,000+",
+        "url": "https://play.google.com/store/apps/details?id=us.flexswag.flexutilitypremium&hl=en&gl=us",
+        "description": "The Ultimate Flex Drivers Utility App - Convenient Tapping & Block Filters..."
+    },
+    {
+        "title": "Eldes Utility tool",
+        "icon": "https://play-lh.googleusercontent.com/t1wrqZgab_egBG-Yk0VRjy7EajvPhpMi7Rbro9jZYLZPl8D91jxmVWcv1XX9JDhgQr1iHvijENP7_0f8qnPP",
+        "score": 4.0,
+        "installs": "10,000+",
+        "url": "https://play.google.com/store/apps/details?id=org.eldes.tool&hl=en&gl=us",
+        "description": "Configure new generation Eldes hybrid systems...."
     },
     {
         "title": "IndusInd Bank: Savings A/C, FD",
@@ -256,20 +256,20 @@
         "description": "Super fast and unlimited VPN proxy. Secure proxy for Chat, Video and Gaming...."
     },
     {
-        "title": "Navy COOL",
-        "icon": "https://play-lh.googleusercontent.com/dQ0Fzr5BW2sNl4oF_GvR1SmcuKC62VKy-gxTTUHYoWdwoIKrdDDpKhIhKO1uiH_-pR1uosKS5vG-GarTPM42tJs",
-        "score": 3.5,
-        "installs": "50,000+",
-        "url": "https://play.google.com/store/apps/details?id=com.tracen.navycool&hl=en&gl=us",
-        "description": "Top tools from Navy COOL, the Navy's Credentialing Opportunities On-Line website..."
-    },
-    {
         "title": "ColabTools",
         "icon": "https://play-lh.googleusercontent.com/tatqtLtP99Ijj-bpKG0Ky9IR7vjLtZcU9JKiZAke71NaAzl11Me5cOAuU0H-6THphUhQ_ZJcHQWtyMe3re2u",
         "score": 4.0,
         "installs": "5,000+",
         "url": "https://play.google.com/store/apps/details?id=com.colabtools.app&hl=en&gl=us",
         "description": "ColabTools is an enterprise-level construction management app...."
+    },
+    {
+        "title": "Navy COOL",
+        "icon": "https://play-lh.googleusercontent.com/dQ0Fzr5BW2sNl4oF_GvR1SmcuKC62VKy-gxTTUHYoWdwoIKrdDDpKhIhKO1uiH_-pR1uosKS5vG-GarTPM42tJs",
+        "score": 3.5,
+        "installs": "50,000+",
+        "url": "https://play.google.com/store/apps/details?id=com.tracen.navycool&hl=en&gl=us",
+        "description": "Top tools from Navy COOL, the Navy's Credentialing Opportunities On-Line website..."
     },
     {
         "title": "Cool Black Launcher Theme",
@@ -280,20 +280,20 @@
         "description": "Cool Black Launcher Theme to Make your phone stylish..."
     },
     {
-        "title": "Smart Tools - All In One",
-        "icon": "https://play-lh.googleusercontent.com/5ICBja3ydraF98pbG-E08J2Yi8n42ysnA_gmmNd_0K_rOH3HeVmhSQ0c9JgLkqASv4nANubZUaB0XBZnT6p2",
-        "score": 4.5,
-        "installs": "1,000,000+",
-        "url": "https://play.google.com/store/apps/details?id=com.pcmehanik.smarttoolbox&hl=en&gl=us",
-        "description": "Useful kit of tools with carpenter, construction, measure tools and utilities...."
-    },
-    {
         "title": "Toolive - Productivity Tools",
         "icon": "https://play-lh.googleusercontent.com/WJYTlEFMNh9A_deI2aCxE7FYmllS5JeOttrCsv9S5NfBqzNvWWhNCbn3YMaKM1cWHWfFwOop2L-HQtG3xW1y",
         "score": 3.9,
         "installs": "10,000+",
         "url": "https://play.google.com/store/apps/details?id=com.digitaltool.mobiletoolbox.smarttoolbox&hl=en&gl=us",
         "description": "150+ essential tools in one app. PDF, Calc, Unit Converter & more, Works Offline..."
+    },
+    {
+        "title": "Smart Tools - All In One",
+        "icon": "https://play-lh.googleusercontent.com/5ICBja3ydraF98pbG-E08J2Yi8n42ysnA_gmmNd_0K_rOH3HeVmhSQ0c9JgLkqASv4nANubZUaB0XBZnT6p2",
+        "score": 4.5,
+        "installs": "1,000,000+",
+        "url": "https://play.google.com/store/apps/details?id=com.pcmehanik.smarttoolbox&hl=en&gl=us",
+        "description": "Useful kit of tools with carpenter, construction, measure tools and utilities...."
     },
     {
         "title": "ToolBox Pro: All-in-One Tools",
@@ -304,11 +304,11 @@
         "description": "110+ tools in one app: calculators, converters, phone tests and more..."
     },
     {
-        "title": "Ref Tools",
-        "icon": "https://play-lh.googleusercontent.com/tNI8sRoHH1aWBbsZPDiX4_FliCb5U9qFrUYQOHvX29g0ufA9TcW2EwvOmwml1SxhyLpDxoxH56L4lF6zw4m4bQ",
-        "score": 4.7,
-        "installs": "1,000,000+",
-        "url": "https://play.google.com/store/apps/details?id=com.danfoss.koolapp&hl=en&gl=us",
-        "description": "The all-in-one app for air conditioning and refrigeration technicians...."
+        "title": "Tooly Toolbox All Tools In One",
+        "icon": "https://play-lh.googleusercontent.com/3cC0TdImz_yFG1VFu_hDbHhsy0kGPgijsoffE_1gVjlmAOYMVzQfGmGa50m3JyyYbiqENSeveS0bNcLSNbnB",
+        "score": 4.2,
+        "installs": "500,000+",
+        "url": "https://play.google.com/store/apps/details?id=com.yousx.thetoolsapp&hl=en&gl=us",
+        "description": "All-in-one smart tool box with converters, utilities & AI productivity tools...."
     }
 ]
