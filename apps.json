@@ -16,20 +16,20 @@
         "description": "Chat to start writing, planning, creating, learning and more with Google AI..."
     },
     {
-        "title": "Microsoft Copilot",
-        "icon": "https://play-lh.googleusercontent.com/LO0qJeIk4uKo6HJB5fkMpipB9x4BedNr0YegnCJKOxsX8SNZIoY-NC8-KL-cLQyUgmmKFyZRa0cdyaNkDsyBveg",
-        "score": 4.4,
-        "installs": "1,000,000,000+",
-        "url": "https://play.google.com/store/apps/details?id=com.microsoft.office.officehubrow&hl=en&gl=us",
-        "description": "Work smarter with intelligence for writing, planning, organizing & productivity...."
-    },
-    {
         "title": "Claude by Anthropic",
         "icon": "https://play-lh.googleusercontent.com/YeFCFSW5LkBVdsEAL_fjzxDxTbhKz31j1uZUfDbSaCeM0t4Bi3SqyHTWzWsUsZnbwjofXhYajitG_gr2_B2xil8",
         "score": 4.7,
         "installs": "100,000,000+",
         "url": "https://play.google.com/store/apps/details?id=com.anthropic.claude&hl=en&gl=us",
         "description": "Chat with AI: Your smart writing assistant, AI generator, and coding partner...."
+    },
+    {
+        "title": "Microsoft Copilot",
+        "icon": "https://play-lh.googleusercontent.com/LO0qJeIk4uKo6HJB5fkMpipB9x4BedNr0YegnCJKOxsX8SNZIoY-NC8-KL-cLQyUgmmKFyZRa0cdyaNkDsyBveg",
+        "score": 4.4,
+        "installs": "1,000,000,000+",
+        "url": "https://play.google.com/store/apps/details?id=com.microsoft.office.officehubrow&hl=en&gl=us",
+        "description": "Work smarter with intelligence for writing, planning, organizing & productivity...."
     },
     {
         "title": "Google Calendar",
@@ -128,12 +128,12 @@
         "description": "50 offline tools: calculator, converter, QR scanner, compass, flashlight, NFC..."
     },
     {
-        "title": "Flex Utility Premium",
-        "icon": "https://play-lh.googleusercontent.com/QSiFVkAisdK_Qz2U4gReFvH6udawk_GBHBwqhU_AaBg-EFVPtf8KViKqKsnGPIElSxzb7-ZNPX8tMJNyM0qP",
-        "score": 4.7,
+        "title": "Toolive - Productivity Tools",
+        "icon": "https://play-lh.googleusercontent.com/WJYTlEFMNh9A_deI2aCxE7FYmllS5JeOttrCsv9S5NfBqzNvWWhNCbn3YMaKM1cWHWfFwOop2L-HQtG3xW1y",
+        "score": 3.9,
         "installs": "10,000+",
-        "url": "https://play.google.com/store/apps/details?id=us.flexswag.flexutilitypremium&hl=en&gl=us",
-        "description": "The Ultimate Flex Drivers Utility App - Convenient Tapping & Block Filters..."
+        "url": "https://play.google.com/store/apps/details?id=com.digitaltool.mobiletoolbox.smarttoolbox&hl=en&gl=us",
+        "description": "150+ essential tools in one app. PDF, Calc, Unit Converter & more, Works Offline..."
     },
     {
         "title": "Multi Utility Tools",
@@ -144,20 +144,20 @@
         "description": "Tools for calculations, text tasks, planning, and other everyday activities too...."
     },
     {
-        "title": "Toolive - Productivity Tools",
-        "icon": "https://play-lh.googleusercontent.com/WJYTlEFMNh9A_deI2aCxE7FYmllS5JeOttrCsv9S5NfBqzNvWWhNCbn3YMaKM1cWHWfFwOop2L-HQtG3xW1y",
-        "score": 3.9,
+        "title": "Flex Utility Premium",
+        "icon": "https://play-lh.googleusercontent.com/QSiFVkAisdK_Qz2U4gReFvH6udawk_GBHBwqhU_AaBg-EFVPtf8KViKqKsnGPIElSxzb7-ZNPX8tMJNyM0qP",
+        "score": 4.7,
         "installs": "10,000+",
-        "url": "https://play.google.com/store/apps/details?id=com.digitaltool.mobiletoolbox.smarttoolbox&hl=en&gl=us",
-        "description": "150+ essential tools in one app. PDF, Calc, Unit Converter & more, Works Offline..."
+        "url": "https://play.google.com/store/apps/details?id=us.flexswag.flexutilitypremium&hl=en&gl=us",
+        "description": "The Ultimate Flex Drivers Utility App - Convenient Tapping & Block Filters..."
     },
     {
-        "title": "All Smart Tools - Daily Uses",
-        "icon": "https://play-lh.googleusercontent.com/QF48zb-hS1I41jeluuOMTuChhDzHHbqaD4KiEZHRxbVlVMndnDqVVUOhhwotCAFaVwNgQPXFtbAHKz2S3rFKeA",
-        "score": 3.9,
-        "installs": "50,000+",
-        "url": "https://play.google.com/store/apps/details?id=com.sm.allsmarttools&hl=en&gl=us",
-        "description": "125+ daily utility tools: converter, scanner, calculator & more..."
+        "title": "Omni Tools – All in One Tools",
+        "icon": "https://play-lh.googleusercontent.com/UZJUdRWQVD7kS9LtJSwCBZeQwOWflOfrB7XxB4vv_nvxCNmJczdik1elEOjUS8xvpDbgIWKIXBFDM33I8I5Bsg",
+        "score": 4.0,
+        "installs": "5,000+",
+        "url": "https://play.google.com/store/apps/details?id=com.tss.omnitools&hl=en&gl=us",
+        "description": "61 Free Tools: Scanner, Calculator, PDF, Finance & Health Suite. 100% Offline...."
     },
     {
         "title": "IndusInd Bank: Savings A/C, FD",
@@ -240,20 +240,20 @@
         "description": "Super fast and unlimited VPN proxy. Secure proxy for Chat, Video and Gaming...."
     },
     {
-        "title": "Navy COOL",
-        "icon": "https://play-lh.googleusercontent.com/dQ0Fzr5BW2sNl4oF_GvR1SmcuKC62VKy-gxTTUHYoWdwoIKrdDDpKhIhKO1uiH_-pR1uosKS5vG-GarTPM42tJs",
-        "score": 3.5,
-        "installs": "50,000+",
-        "url": "https://play.google.com/store/apps/details?id=com.tracen.navycool&hl=en&gl=us",
-        "description": "Top tools from Navy COOL, the Navy's Credentialing Opportunities On-Line website..."
-    },
-    {
         "title": "ColabTools",
         "icon": "https://play-lh.googleusercontent.com/tatqtLtP99Ijj-bpKG0Ky9IR7vjLtZcU9JKiZAke71NaAzl11Me5cOAuU0H-6THphUhQ_ZJcHQWtyMe3re2u",
         "score": 4.0,
         "installs": "5,000+",
         "url": "https://play.google.com/store/apps/details?id=com.colabtools.app&hl=en&gl=us",
         "description": "ColabTools is an enterprise-level construction management app...."
+    },
+    {
+        "title": "Navy COOL",
+        "icon": "https://play-lh.googleusercontent.com/dQ0Fzr5BW2sNl4oF_GvR1SmcuKC62VKy-gxTTUHYoWdwoIKrdDDpKhIhKO1uiH_-pR1uosKS5vG-GarTPM42tJs",
+        "score": 3.5,
+        "installs": "50,000+",
+        "url": "https://play.google.com/store/apps/details?id=com.tracen.navycool&hl=en&gl=us",
+        "description": "Top tools from Navy COOL, the Navy's Credentialing Opportunities On-Line website..."
     },
     {
         "title": "Cool Black Launcher Theme",
@@ -294,5 +294,13 @@
         "installs": "50,000+",
         "url": "https://play.google.com/store/apps/details?id=com.supercool.ai&hl=en&gl=us",
         "description": "Your AI assistant, reimagined for mobile. Chat, create, and execute AI tools..."
+    },
+    {
+        "title": "CooLink",
+        "icon": "https://play-lh.googleusercontent.com/OyiYtFfgimKVbb5SQ5kL7HgCiOJ_0AVn3ff5N_gJp16Y0NXA1ENJ69ahup0FP0gI0JHZhvd739zMQvqRUymMWw",
+        "score": 3.5,
+        "installs": "1,000,000+",
+        "url": "https://play.google.com/store/apps/details?id=com.coocaa.coolita&hl=en&gl=us",
+        "description": "A smart TV assistant in your hand with search, casting, and control functions...."
     }
 ]
